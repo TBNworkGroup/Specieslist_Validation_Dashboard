@@ -26,6 +26,7 @@ e732a0a3-33e2-450c-9dbd-7a2358852e9b,t0003469,family,Podiata,Grammotheleaceae,""
 edb83e5c-202b-464b-8bf8-cd096c91508f,t0088777,species,Bacteria,Trichodesmium erythraeum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/edb83e5c-202b-464b-8bf8-cd096c91508f
 dad2c38f-bcd9-4126-bde3-574f5dc6b89d,t0089328,species,Bacteria,Komvophoron constrictum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/dad2c38f-bcd9-4126-bde3-574f5dc6b89d
 7466a425-42e9-4ea4-ab98-6ba7dc0dfcb8,t0042611,species,Podiata,Phanerochaete subodontoidea,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/7466a425-42e9-4ea4-ab98-6ba7dc0dfcb8
+0f114b29-84e1-4035-b59f-591e18a055bb,t0042154,species,Podiata,Oidium leucas-javanicae,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/0f114b29-84e1-4035-b59f-591e18a055bb
 8a8db94e-4757-48ed-9933-e404b729c4bb,t0043678,species,Podiata,Rhinocladiella schulzeri,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/8a8db94e-4757-48ed-9933-e404b729c4bb
 b4250cca-b6fa-43a1-9d4c-d3ba9990edbd,t0061254,species,Animalia,Demodex folliculorum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/b4250cca-b6fa-43a1-9d4c-d3ba9990edbd
 dba8ef60-49c8-4707-a6f6-792dd04a9d14,t0071102,species,Animalia,Amblyomma microplus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/dba8ef60-49c8-4707-a6f6-792dd04a9d14
@@ -37,6 +38,9 @@ e3783794-425a-454e-b32e-e3f6d0995dcb,t0099210,species,Animalia,Totanus sinicus,"
 9e7b74f0-5540-4473-91a6-6be4430675aa,t0099207,species,Animalia,Totanus dextrilobatus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/9e7b74f0-5540-4473-91a6-6be4430675aa
 4225392f-153d-43bc-a311-625f2ac0f574,t0103315,species,Animalia,Iniistius evides,"",原生 Native,"","","暫無危機（LC, Least Concern）","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/4225392f-153d-43bc-a311-625f2ac0f574
 9c2abbb7-5698-48e6-b591-d95a61afeab8,t0050811,species,Animalia,Enneapterygius rubicauda,"",原生 Native,"","","暫無危機（LC, Least Concern）","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/9c2abbb7-5698-48e6-b591-d95a61afeab8
+76dba766-cdf4-4fe4-ae98-f142e81d17a9,t0031342,species,Animalia,Opsariichthys evolans,"",原生 Native,"","暫無危機（LC, Least Concern）","暫無危機（LC, Least Concern）","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/76dba766-cdf4-4fe4-ae98-f142e81d17a9
+ba1431a7-f754-4687-88fc-cbae0450977d,t0052438,species,Animalia,Pararasbora moltrechti,台灣特有,原生 Native,珍貴稀有保育類野生動物,"瀕危（EN, Endangered）","",輕度,TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/ba1431a7-f754-4687-88fc-cbae0450977d
+9f047b18-2044-4577-b24f-fcaedf5242da,t0097735,species,Animalia,Cobitis taenia,"","","","","暫無危機（LC, Least Concern）","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/9f047b18-2044-4577-b24f-fcaedf5242da
 7d466ad3-4443-4f8a-a648-7fb12fab8396,t0105475,species,Animalia,Monocentris chrysadamas,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/7d466ad3-4443-4f8a-a648-7fb12fab8396
 6cf614a6-e2a2-4bb8-91c5-fd375ef9297f,t0126167,species,Animalia,Antennarius commerson,"","","","","暫無危機（LC, Least Concern）","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/6cf614a6-e2a2-4bb8-91c5-fd375ef9297f
 9b3d69be-5d3f-4cc6-a458-c2e5c5a7b6a4,t0123706,species,Animalia,Numenius rufescens,"","","","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/9b3d69be-5d3f-4cc6-a458-c2e5c5a7b6a4
@@ -106,8 +110,17 @@ eaa92a82-44d5-46ba-9030-acb70a03a137,t0103453,species,Fungi,Basidiobolus haptosp
 ed7ce38f-9970-457c-a8b9-c9ea4832ac93,t0035384,species,Podiata,Dendryphion broussonetiae,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/ed7ce38f-9970-457c-a8b9-c9ea4832ac93
 a8360278-9ea1-42b3-a647-2dfb9fc7f6e5,t0099347,species,Podiata,Annulohypoxylon microdiscum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/a8360278-9ea1-42b3-a647-2dfb9fc7f6e5
 444bef19-6fea-4c69-a016-740a8b8dd5d0,t0099348,species,Podiata,Annulohypoxylon pouceanum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/444bef19-6fea-4c69-a016-740a8b8dd5d0
+366fdfdb-e7b9-461e-b45e-c2271e13214b,t0035623,species,Podiata,Erysiphe polygoni,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/366fdfdb-e7b9-461e-b45e-c2271e13214b
+0d6fa3a1-2aab-41ad-a44f-009fbd22d515,t0122716,species,Podiata,Erysiphe neolycopersici,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/0d6fa3a1-2aab-41ad-a44f-009fbd22d515
+5ad69fd5-82f8-4f31-941d-7257620106eb,t0042785,species,Podiata,Phyllactinia actinidiae-latifoliae,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/5ad69fd5-82f8-4f31-941d-7257620106eb
+f3c0e105-44c9-42e5-923d-c1e2ef360532,t0042790,species,Podiata,Phyllactinia corylea,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/f3c0e105-44c9-42e5-923d-c1e2ef360532
 6b3a3ecc-ed21-4b91-ba7b-6aec7119fc3a,t0035363,species,Podiata,Dasyscyphus leucophaeus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/6b3a3ecc-ed21-4b91-ba7b-6aec7119fc3a
 aa233ae2-3850-44d0-b778-a60545e2dc9d,t0042542,species,Podiata,Phaeophyscia endococcinea,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/aa233ae2-3850-44d0-b778-a60545e2dc9d
+084fd8f5-89c1-4b1d-9f8d-48785a9de5ec,t0044741,species,Podiata,Usnea leucospilodea,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/084fd8f5-89c1-4b1d-9f8d-48785a9de5ec
+c0cda2af-30b0-4d6c-a617-44a9c75cb92b,t0044754,species,Podiata,Usnea pseudorientalis,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/c0cda2af-30b0-4d6c-a617-44a9c75cb92b
+58520c85-d6a6-476d-b025-7872c62b03b1,t0044757,species,Podiata,Usnea roseola,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/58520c85-d6a6-476d-b025-7872c62b03b1
+be171950-afc0-4fe3-962a-bfc045a9c484,t0044758,species,Podiata,Usnea rubescens,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/be171950-afc0-4fe3-962a-bfc045a9c484
+9d9cc18a-46a7-453b-8a63-15a14719bff1,t0044764,species,Podiata,Usnea undulata,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/9d9cc18a-46a7-453b-8a63-15a14719bff1
 2b15f047-b5cd-4e26-a844-65990f341403,t0044316,species,Podiata,Talaromyces assiutensis,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/2b15f047-b5cd-4e26-a844-65990f341403
 67063e87-68d9-46e1-8c46-89752e44319e,t0044320,species,Podiata,Talaromyces flavus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/67063e87-68d9-46e1-8c46-89752e44319e
 55e4af08-ca41-47ad-a8b8-3c0909581b89,t0044331,species,Podiata,Talaromyces unicus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/55e4af08-ca41-47ad-a8b8-3c0909581b89
@@ -148,9 +161,14 @@ e750a90a-8219-449f-be4d-8817c7a72bc5,t0101136,infraspecies,Chromista,Fallacia fo
 990b7ce5-708c-45bd-aa68-86a596e3ed6f,t0087268,infraspecies,Chromista,Tryblionella marginulata didyma,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/990b7ce5-708c-45bd-aa68-86a596e3ed6f
 73c81a4d-7927-4526-88e9-1ccdc7c30fda,t0101150,infraspecies,Podiata,Cetrariopsis pallescens citrina,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/73c81a4d-7927-4526-88e9-1ccdc7c30fda
 71b0e0bf-b5fd-402f-8e06-297b2398ff0b,t0101125,infraspecies,Podiata,Cladonia rangiferina grisea,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/71b0e0bf-b5fd-402f-8e06-297b2398ff0b
+34183a32-e0b3-4431-ae2d-2f095aea3b80,t0087742,infraspecies,Podiata,Usnea alisani condensata,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/34183a32-e0b3-4431-ae2d-2f095aea3b80
+a205cc63-eee7-4f62-993d-47281adc852e,t0087743,infraspecies,Podiata,Usnea orientalis esorediosa,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/a205cc63-eee7-4f62-993d-47281adc852e
 65be379d-4cea-4a6a-82e0-2efc2c163e5f,t0101164,infraspecies,Podiata,Aspergillus flavus microsporus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/65be379d-4cea-4a6a-82e0-2efc2c163e5f
 af969c5a-eec2-4ad7-aca8-e6fe31d47592,t0101090,infraspecies,Protozoa,Candeina nitida nitida,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/af969c5a-eec2-4ad7-aca8-e6fe31d47592
 3d9639c4-7284-4007-98ed-23a0e816583c,t0087748,infraspecies,Protozoa,Ceratium pulchellum ipulchellum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/3d9639c4-7284-4007-98ed-23a0e816583c
+cda190f2-59f0-4e2a-893c-c4a94fa8816d,t0075066,species,Plantae,Pallavicinia subciliata,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/cda190f2-59f0-4e2a-893c-c4a94fa8816d
+14f8a9c5-1140-4e25-858b-d4ad7636c6f6,t0072814,species,Plantae,Bazzania ovistipula,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/14f8a9c5-1140-4e25-858b-d4ad7636c6f6
+4d5f87d1-4827-4714-9f69-56acaeb54228,t0072822,species,Plantae,Bazzania tridens,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/4d5f87d1-4827-4714-9f69-56acaeb54228
 81f3e26a-4f63-47ea-90a4-d6ad68570d02,t0075276,species,Plantae,Phyllodon lingulatus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/81f3e26a-4f63-47ea-90a4-d6ad68570d02
 38298ba1-5b0b-419e-b1a5-30852c40da85,t0069097,species,Animalia,Metadynoneme tanensis,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/38298ba1-5b0b-419e-b1a5-30852c40da85
 aed82ffa-1f71-4f59-91be-0e47b572e5bf,t0101074,infraspecies,Animalia,Eupithecia likiangi pedisequa,台灣特有,原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/aed82ffa-1f71-4f59-91be-0e47b572e5bf
@@ -160,6 +178,7 @@ aed82ffa-1f71-4f59-91be-0e47b572e5bf,t0101074,infraspecies,Animalia,Eupithecia l
 4441be98-8262-45bc-b1f5-e384e76336ba,t0125375,species,Animalia,Turrilatirus craticulatus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/4441be98-8262-45bc-b1f5-e384e76336ba
 ebaa4c1c-06bc-4320-828c-dab9c6594df7,t0098620,species,Animalia,Pselliophora laneipes,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/ebaa4c1c-06bc-4320-828c-dab9c6594df7
 6165569c-1f33-425e-9808-e99a0ca51f4e,t0099305,species,Plantae,Aidia canthioides,"",原生 Native,"","","",輕度,TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/6165569c-1f33-425e-9808-e99a0ca51f4e
+34e18970-acfb-40e2-bc99-bf27f653ae3a,t0103362,species,Plantae,Leptopetalum coreanum,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/34e18970-acfb-40e2-bc99-bf27f653ae3a
 aa205d4e-3a56-4736-bd50-2b23d17d094a,t0101087,infraspecies,Animalia,Boloria palina yangi,台灣特有,原生 Native,"","資料缺乏（DD, Data Deficient）","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/aa205d4e-3a56-4736-bd50-2b23d17d094a
 485d2995-9adb-42cf-b3cd-d95918509017,t0096799,species,Animalia,Sistrum ricinus,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/485d2995-9adb-42cf-b3cd-d95918509017
 1fd7a20c-055c-4f18-8c6e-d47278f63585,t0122842,species,Animalia,Kisaura obrussa,"",原生 Native,"","","","",TC taxon_id已刪除,,https://vvtaxatree.tbn.org.tw/taxa/1fd7a20c-055c-4f18-8c6e-d47278f63585

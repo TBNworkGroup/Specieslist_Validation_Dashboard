@@ -46,7 +46,6 @@ t0002704,Genus,Gordonia,J.Ellis,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/
 t0002788,Genus,Trichodesma,R.Br.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002788
 t0002806,Genus,Limnophila,R.Br.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002806
 t0002809,Genus,Scoparia,L.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002809
-t0002817,Genus,Lindernia,All.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002817
 t0002822,Genus,Thunbergia,Retz.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002822
 t0002890,Class,Cestoda,"",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002890
 t0002891,Class,Chondrichthyes,"",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0002891
@@ -127,6 +126,7 @@ t0011048,Genus,Branchiura,"Beddard, 1892",TRUE,FALSE,FALSE,學名重複,https://
 t0011573,Genus,Cerataulina,"Hendel, 1907",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0011573
 t0011820,Genus,Chloris,"Cuvier, 1800",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0011820
 t0012182,Genus,Colus,"Röding, 1798",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0012182
+t0012451,Genus,Cryptolechia,"",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0012451
 t0012491,Genus,Ctenophora,"",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0012491
 t0012535,Genus,Cuspidaria,"Nardo, 1840",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0012535
 t0012735,Genus,Nais,"Müller, 1774",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0012735
@@ -218,9 +218,11 @@ t0026000,Genus,Bubalus,"",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-han
 t0026255,Genus,Serpula,"Linnaeus, 1758",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0026255
 t0026312,Subgenus,Zeugodacus,"Hendel, 1927",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0026312
 t0029211,Species,Ficus variegata,"Röding, 1798",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0029211
+t0042147,Species,Erysiphe betae,(Vanha) Weltzien,TRUE,TRUE,TRUE,學名重複,https://taicol.tw/zh-hant/taxon/t0042147
 t0043745,Species,Rhopographus formosanus,Sawada,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0043745
 t0046167,Species,Hemigraphis reptans,(G.Forst.) T.Anderson ex Hemsl.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0046167
 t0054642,Species,Ormosia formosana,Kaneh.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0054642
+t0058063,Species,Hypodematium shingii,"Li Bing Zhang, Fan, X.-P. & X.F. Ga",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0058063
 t0082442,Species,Ormosia formosana,"Edwards, 1921",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0082442
 t0088182,Genus,Gordonia,(ex Tsukamura 1971.0) Stackebrandt et al. 1989,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0088182
 t0088272,Genus,Micrococcus,Cohn 1872 (Approved Lists 1980),TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0088272
@@ -282,8 +284,6 @@ t0103607,Genus,Cinclidium,"Blyth, 1842",TRUE,FALSE,FALSE,學名重複,https://ta
 t0104520,Genus,Rottboellia,L.f.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0104520
 t0105557,Genus,Hageniella,Broth.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0105557
 t0105964,Genus,Siphonaria,"Sowerby I, 1823",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0105964
-t0105972,Genus,Clastobryellina,(M.Fleisch.) H.Akiyama,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0105972
-t0105979,Section,Clastobryellina,M.Fleisch.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0105979
 t0106023,Genus,Munda,"Stål, 1877",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106023
 t0106025,Genus,Mnesibulus,"Stål, 1877",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106025
 t0106026,Genus,Modicogryllus,"Chopard, 1961",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106026
@@ -299,7 +299,6 @@ t0106079,Genus,Myrmecophilus,"Berthold, 1827",TRUE,TRUE,FALSE,學名重複,https
 t0106080,Subgenus,Myrmecophilus,"Berthold, 1827",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106080
 t0106095,Subgenus,Diestrammena,"Brunner von Wattenwyl, 1888",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106095
 t0106666,Genus,Acrocephalus,Benth.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106666
-t0106935,Subgenus,Lindernia,"",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0106935
 t0107008,Genus,Breviturma,"Stöhr, Boissin & Hoareau, 2013",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0107008
 t0107011,Subgenus,Breviturma,"Stöhr, Boissin & Hoareau, 2013",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0107011
 t0107064,Infraorder,Cetacea,"Brisson, 1762",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0107064
@@ -319,6 +318,7 @@ t0122494,Subgenus,Metriogryllacris,"Karny, 1937",TRUE,TRUE,FALSE,學名重複,ht
 t0122538,Genus,Quadrula,"Rafinesque, 1820",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0122538
 t0122596,Subgenus,Plagiorhynchus,"",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0122596
 t0122659,Genus,Ranzania,T.Itô,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0122659
+t0122685,Species,Erysiphe betae,(Vanha) Weltzien,TRUE,TRUE,TRUE,學名重複,https://taicol.tw/zh-hant/taxon/t0122685
 t0123754,Subgenus,Stenobracon,"Szépligeti, 1901",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0123754
 t0123770,Subgenus,Aesalus,"Fabricius, 1801",TRUE,TRUE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0123770
 t0124086,Order,Salviniales,Bartl.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0124086
@@ -347,6 +347,8 @@ t0137003,Genus,Liparis,"Scopoli, 1777",TRUE,FALSE,FALSE,學名重複,https://tai
 t0137005,Genus,Nyssa,Gronov. ex L.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0137005
 t0137006,Genus,Orthosia,Decne.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0137006
 t0137032,Species,Rhopographus formosanus,"Malaise, 1961",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0137032
+t0137978,Species,Hypodematium shingii,"Li Bing Zhang, X.P.Fan & X.F.Gao",TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0137978
+t0138226,Genus,Cryptolechia,A.Massal.,TRUE,FALSE,FALSE,學名重複,https://taicol.tw/zh-hant/taxon/t0138226
 t0000060,Phylum,Nitrospira,Garrity & Holt 2001,TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0000060
 t0000080,Phylum,Heliozoa,"",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0000080
 t0000137,Subphylum,Lobosa,"",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0000137
@@ -372,6 +374,7 @@ t0018044,Genus,Velarifictorus,"Randell, 1964",TRUE,TRUE,FALSE,學名加命名者
 t0018682,Genus,Diestrammena,"Brunner von Wattenwyl, 1888",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0018682
 t0018964,Genus,Duolandrevus,"Kirby, 1906",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0018964
 t0020296,Genus,Gryllus,"Linnaeus, 1758",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0020296
+t0042147,Species,Erysiphe betae,(Vanha) Weltzien,TRUE,TRUE,TRUE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0042147
 t0092936,Genus,Metriogryllacris,"Karny, 1937",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0092936
 t0101372,Subgenus,Sesapa,"Walker, 1854",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0101372
 t0101385,Subgenus,Atomaria,"Stephens, 1829",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0101385
@@ -404,8 +407,11 @@ t0121727,Genus,Parasarcophaga,"Johnston & Tiegs, 1921",TRUE,TRUE,FALSE,學名加
 t0121728,Subgenus,Parasarcophaga,"Johnston & Tiegs, 1921",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0121728
 t0121729,Subgenus,Sinonipponia,"Rohdendorf, 1965",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0121729
 t0122494,Subgenus,Metriogryllacris,"Karny, 1937",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0122494
+t0122685,Species,Erysiphe betae,(Vanha) Weltzien,TRUE,TRUE,TRUE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0122685
 t0123754,Subgenus,Stenobracon,"Szépligeti, 1901",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0123754
 t0123770,Subgenus,Aesalus,"Fabricius, 1801",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0123770
 t0125236,Subgenus,Duolandrevus,"Kirby, 1906",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0125236
 t0134737,Infraclass,Scolecida,"",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0134737
 t0136839,Subgenus,Xiphidiopsis,"Redtenbacher, 1891",TRUE,TRUE,FALSE,學名加命名者重複,https://taicol.tw/zh-hant/taxon/t0136839
+t0042147,Species,Erysiphe betae,(Vanha) Weltzien,TRUE,TRUE,TRUE,學名加命名者與階層重複,https://taicol.tw/zh-hant/taxon/t0042147
+t0122685,Species,Erysiphe betae,(Vanha) Weltzien,TRUE,TRUE,TRUE,學名加命名者與階層重複,https://taicol.tw/zh-hant/taxon/t0122685

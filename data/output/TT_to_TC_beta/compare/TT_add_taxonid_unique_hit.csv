@@ -223,6 +223,7 @@ a663aadb-e685-4b80-907a-50d35e3ac052,genus,Plantae,"",Ismene,1,t0092668,accepted
 dde2339e-27cc-4a66-813f-3aef9aa24c57,genus,Plantae,"",Collinia,1,t0023539,accepted
 1fe1eaec-8ec5-4803-a3ae-eab05acc31e5,genus,Plantae,"",Neodypsis,1,t0024357,accepted
 06eae701-70b2-4ba8-a60e-6c4e448ac288,genus,Plantae,"",Aneilema,1,t0091756,accepted
+9747477e-6e26-4c96-8435-1e7279d5994f,genus,Plantae,"",Rhoeo,1,t0137980,accepted
 2619aea5-3e99-41bb-99e8-e8b211f8b052,genus,Plantae,"",Setcreasea,1,t0094677,accepted
 fd5fb76e-f7c7-47c1-9c6e-a2ed2f95023f,genus,Plantae,"",Heteranthera,1,t0094477,accepted
 bdee11fc-3c98-4def-8406-0acaf5fcca3c,genus,Plantae,"",Monochoria,1,t0024318,accepted
@@ -516,6 +517,7 @@ b6ebab58-240b-4fd8-b930-22d53fb33075,family,Podiata,"",Heterosporium,1,t0094479,
 7bd9e0ed-8749-4803-b987-e4f0edc17272,genus,Plantae,"",Dichotomococcus,1,t0025640,accepted
 70c5a164-d77c-42b1-a935-1e778a43df7e,genus,Podiata,"",Trichurus,1,t0092024,accepted
 076ccd04-9247-4659-a605-2e8aafd8c64d,genus,Podiata,"",Asterocalycella,1,t0007086,accepted
+567a4a4d-967d-4842-a3ab-498c38969040,genus,Podiata,"",Coelocaulon,1,t0138087,accepted
 63b6aeb5-5e64-403e-b337-15d425d901b7,genus,Protozoa,"",Cononellopsis,1,t0006581,accepted
 224d6420-6311-43b7-aa4e-7d51e8343233,genus,Protozoa,"",Tintinopsis,1,t0006880,accepted
 1faccb0a-06f4-492c-9ad1-6d76cfef47dd,genus,Protozoa,"",Neoceratium,1,t0006730,accepted
@@ -684,6 +686,7 @@ b94e6332-ba46-45ef-9c15-b3df52ebeac8,species,Plantae,"",Alsophila acaulis,1,t002
 e4014875-841c-463d-8eb2-e2ea90058a7b,species,Plantae,"",Alsophila spinulosa,1,t0026461,accepted
 b6f57f69-7250-4fdc-89eb-9af8a8e99e71,species,Plantae,"",Odontosoria chinensis,1,t0026477,accepted
 fd38eb70-ff36-480f-a0de-fd493781d924,species,Plantae,"",Osmolindsaea odorata,1,t0026480,accepted
+00b9bc9c-c9ea-4b03-9d96-9feb0f7eee93,species,Plantae,"",Lindsaea merrillii,1,t0138553,accepted
 f547eaf6-a05a-44cb-aa95-51bbc7ca1f8a,species,Plantae,"",Lindsaea obtusa,1,t0026474,accepted
 94ce47e9-cad8-441b-8c08-a2b8b4ff61f7,species,Plantae,"",Monachosorum henryi,1,t0026606,accepted
 291bb413-a23c-42ec-aefb-b756fb756d9f,species,Plantae,"",Pteridium revolutum,1,t0059120,not-accepted
@@ -704,7 +707,7 @@ e6993b60-9012-4ecb-984c-45eb1fef0de0,species,Plantae,"",Microlepia speluncae,1,t
 049bc750-97e1-4095-a0e7-329eae2c73c4,species,Plantae,"",Microlepia trichosora,1,t0026603,accepted
 446a4955-3e46-439f-b74a-3467afdc67cf,species,Plantae,"",Coniogramme japonica,1,t0026486,accepted
 9ef8193c-9651-40ec-9745-480091d72f01,species,Plantae,"",Cryptogramma brunoniana,1,t0026488,accepted
-c9f794f4-5b99-4b23-a027-04e893dee9fc,species,Plantae,"",Ceratopteris gaudichaudii,1,t0026491,not-accepted
+c9f794f4-5b99-4b23-a027-04e893dee9fc,species,Plantae,"",Ceratopteris gaudichaudii,1,t0137356,accepted
 e705688c-6b01-4972-b77a-e1484fbc380a,species,Plantae,"",Ceratopteris thalictroides,1,t0026491,accepted
 daaf5cec-12a1-4a21-96bd-2b005fe050f4,species,Plantae,"",Ceratopteris pteridoides,1,t0052936,accepted
 55b3260b-97c4-4f52-994b-eacd36597f6e,species,Plantae,"",Onychium lucidum,1,t0026494,accepted
@@ -721,7 +724,7 @@ e0506be4-bf86-4d45-94d7-b35e1cf165d9,species,Plantae,"",Pteris longipinna,1,t002
 1f5108bc-8fe9-4e01-86bc-0d5b55120ac5,species,Plantae,"",Pteris nipponica,1,t0026517,accepted
 0dabb041-f09f-47e4-a9c9-49ee8a785099,species,Plantae,"",Pteris pellucidifolia,1,t0026508,not-accepted
 b72699a5-ed75-425f-8722-519a0ae718c2,species,Plantae,"",Pteris perplexa,1,t0026519,accepted
-f12055ff-87a5-4bca-a607-29ba7e54c349,species,Plantae,"",Tapeinidium gracile,1,t0026482,not-accepted
+f12055ff-87a5-4bca-a607-29ba7e54c349,species,Plantae,"",Tapeinidium gracile,1,t0137337,accepted
 3a539720-16d0-49c6-90f1-764956c635f0,species,Plantae,"",Pteris tripartita,1,t0026527,accepted
 f78fa870-9e64-4dc2-ab05-1be0db9716dc,species,Plantae,"",Pteris vittata,1,t0026528,accepted
 3a2ef127-5c92-4fec-8e64-2a6e45be3639,species,Plantae,"",Cheilanthes argentea,1,t0026533,not-accepted
@@ -1048,7 +1051,7 @@ b75a58d6-c499-44c3-b3cc-b359414c395f,species,Plantae,"",Tsuga diversifolia,1,t01
 a5e4ed29-93c0-4a16-88d5-59eebfdd57bd,species,Plantae,"",Abies kawakamii,1,t0052518,accepted
 66e6f912-4c98-41c5-a8ce-b195637a0863,species,Plantae,"",Abies mariesii,1,t0099253,accepted
 1b32543f-b015-4ba3-9e8e-14a7d1dc258b,species,Plantae,"",Abies firma,1,t0060760,accepted
-fac928bb-bd6c-4959-b482-fd79e70f50c7,species,Plantae,"",Araucaria excelsa,1,t0040224,not-accepted
+fac928bb-bd6c-4959-b482-fd79e70f50c7,species,Plantae,"",Araucaria excelsa,1,t0137303,accepted
 c4235611-320b-44ab-a3b6-91e54cdc3c53,species,Plantae,"",Araucaria heterophylla,1,t0061021,accepted
 fb8ea7eb-f096-4530-a8d4-863c4be9f6ce,species,Plantae,"",Agathis dammara,1,t0060868,accepted
 64b6c516-b6b9-431d-9932-14417f2aa8d0,species,Plantae,"",Agathis robusta,1,t0060869,accepted
@@ -1091,6 +1094,7 @@ ca6b658e-6817-4230-a3bd-97ec63a5b4a2,species,Plantae,"",Torreya grandis,1,t01356
 b4064a00-be07-4553-b2b4-03537f72af73,species,Plantae,"",Nymphaea odorata,1,t0074970,accepted
 b132feca-59c6-49df-8a51-c6e56c1cb934,species,Plantae,"",Nymphaea rubra,1,t0054594,accepted
 30c1ff04-9201-42fe-a3e1-241162bd01ac,species,Plantae,"",Nuphar pumila,1,t0054592,accepted
+72bb1aba-d716-4a20-9432-7d073f64409c,species,Plantae,"",Nuphar rubrodisca,1,t0137562,accepted
 92d7a356-670c-41a7-8396-6ce54a01209a,species,Plantae,"",Victoria cruziana,1,t0069785,accepted
 04607f6f-10a6-4b06-9b11-363d8d5a8dd7,species,Plantae,"",Kadsura japonica,1,t0054137,accepted
 ba45b621-bba2-42c5-bff3-a1096de56ac1,species,Plantae,"",Kadsura philippinensis,1,t0054139,accepted
@@ -1260,8 +1264,6 @@ b26d509b-29c1-4402-aa43-c4e4cdd070f7,species,Plantae,"",Syngonium wendlandii,1,t
 ac71e60e-b0d6-4d77-8850-65de9df07461,species,Plantae,"",Syngonium macrophyllum,1,t0069503,accepted
 0753b178-4b68-4ab5-8702-dee0e2679552,species,Plantae,"",Syngonium mauroanum,1,t0069504,accepted
 53e6d46e-13ea-46f5-af84-f05747edb1c3,species,Plantae,"",Typhonium roxburghii,1,t0055702,accepted
-e2c67215-c9d1-4771-a2d1-4890db8fd68c,species,Plantae,"",Wolffia arrhiza,1,t0049351,misapplied
-67cefe07-5436-4d14-851d-410c55980e63,species,Plantae,"",Wolffia microscopica,1,t0049351,misapplied
 ac6837b3-d426-4062-b606-c48ff45d620d,species,Plantae,"",Xanthosoma sagittifolium,1,t0049354,accepted
 8195618e-b15f-4a9f-b9e0-3e94c77d5537,species,Plantae,"",Xanthosoma violaceum,1,t0049355,accepted
 366193c6-4d43-40e5-b4a9-da0b9bc8f87a,species,Plantae,"",Zantedeschia rehmannii,1,t0049370,accepted
@@ -1330,7 +1332,7 @@ d121509a-b9ef-454f-8384-c15f15810985,species,Plantae,"",Disporum pullum,1,t00534
 e5d58924-163e-4599-9f88-83ce405f1a21,species,Plantae,"",Smilax menispermoidea,1,t0055371,accepted
 2762aada-e14b-46be-b049-66b5b047bfb3,species,Plantae,"",Smilax nantoensis,1,t0055372,accepted
 94b7248d-b933-4363-a309-bdb110ea2952,species,Plantae,"",Smilax ocreata,1,t0055374,accepted
-3f6c98e0-c058-4f77-90ef-4dd48807b56c,species,Plantae,"",Smilax planipedunculata,1,t0055361,not-accepted
+3f6c98e0-c058-4f77-90ef-4dd48807b56c,species,Plantae,"",Smilax planipedunculata,1,t0075926,not-accepted
 e198226b-8608-4add-b52c-c2935f032399,species,Plantae,"",Smilax sieboldii,1,t0055377,accepted
 1904f5c0-ce77-4699-9a64-a35b64b19df9,species,Plantae,"",Smilax vaginata,1,t0055378,accepted
 541b7ca2-d5e4-4026-ac5f-74fada5a61eb,species,Plantae,"",Smilax septemnervia,1,t0058264,not-accepted
@@ -1440,7 +1442,7 @@ aa23e31f-cebf-46c9-bdab-3937309bd1c2,species,Plantae,"",Dendrobium somae,1,t0053
 4b3eb608-5efc-4056-8449-8806e597760d,species,Plantae,"",Dendrobium xantholeucum,1,t0053330,accepted
 ff61c334-829b-4f8b-b4db-f2cf38c90102,species,Plantae,"",Dendrobium phalaenopsis,1,t0069772,not-accepted
 47269db3-5067-4bf1-9605-9a1adbb8b3c2,species,Plantae,"",Didymoplexiella siamensis,1,t0053373,accepted
-0c8cc7ac-6a4b-4ce7-a09a-aa9668b3aef8,species,Plantae,"",Dienia ophrydis,1,t0057246,not-accepted
+0c8cc7ac-6a4b-4ce7-a09a-aa9668b3aef8,species,Plantae,"",Dienia ophrydis,1,t0057246,accepted
 8c68172a-77ad-411e-836a-7df63e7a06a1,species,Plantae,"",Dienia shuicae,1,t0057246,not-accepted
 31ce67b7-ae9b-40e7-b298-e0d861997340,species,Plantae,"",Diploprora championii,1,t0053430,accepted
 632142f0-5bcb-47e8-b006-3ccc4876f635,species,Plantae,"",Disperis neilgherrensis,1,t0053432,accepted
@@ -1900,7 +1902,7 @@ c0264993-4116-4ef8-ae83-42ac7fd2a82f,species,Plantae,"",Murdannia formosana,1,t0
 12d38e52-65dd-4d2b-bc8e-db250216425f,species,Plantae,"",Dichorisandra reginae,1,t0073666,accepted
 a07e780b-a818-466c-b017-6aeb69b22242,species,Plantae,"",Geogenanthus undatus,1,t0074103,accepted
 761ca60e-65c4-406d-9c6d-e77262ad59f6,species,Plantae,"",Rhoeo discolor,1,t0055636,not-accepted
-15fb0018-3760-4ac0-8ad6-33b34d567a6a,species,Plantae,"",Rhoeo spathacea,1,t0055636,not-accepted
+15fb0018-3760-4ac0-8ad6-33b34d567a6a,species,Plantae,"",Rhoeo spathacea,1,t0137324,accepted
 4fa13534-9fc0-4286-809b-d512cdd3f5c3,species,Plantae,"",Setcreasea purpurea,1,t0058426,not-accepted
 2f826038-1124-4a9c-8eb6-08dbf9e55137,species,Plantae,"",Philydrum lanuginosum,1,t0054778,accepted
 b26179e9-c2ea-4872-8d6b-f9588a267b02,species,Plantae,"",Eichhornia crassipes,1,t0053480,accepted
@@ -2295,7 +2297,7 @@ c9b2cbf3-75c4-4b02-83d9-f2ce8818bce7,species,Plantae,"",Saccharum formosanum,1,t
 22142ec8-24be-4ed0-b9c0-250967b32905,species,Plantae,"",Pseudoraphis spinescens,1,t0054979,misapplied
 b1f4f7a6-c217-4be0-a050-98db3f575924,species,Plantae,"",Pseudosasa usawae,1,t0059116,not-accepted
 d5221ce6-de20-4297-aa16-6dbdc98ce3d8,species,Plantae,"",Saccharum barberi,1,t0055178,accepted
-c5c5284f-7f94-4d68-82c0-c79ad8b1a027,species,Plantae,"",Saccharum sinense,1,t0055181,not-accepted
+c5c5284f-7f94-4d68-82c0-c79ad8b1a027,species,Plantae,"",Saccharum sinense,1,t0055181,accepted
 2de9c5b8-33ad-4427-ab5d-382467f94f72,species,Plantae,"",Saccharum spontaneum,1,t0055182,accepted
 6fa9d42c-e1a4-48ac-8f7c-2742e09f13b0,species,Plantae,"",Sacciolepis indica,1,t0055183,accepted
 42b8521a-6f99-428c-9738-e078aa3661fb,species,Plantae,"",Schizachyrium fragile,1,t0055245,accepted
@@ -2310,7 +2312,7 @@ bbb23772-259b-4e2b-b692-bea7d1e77864,species,Plantae,"",Setaria faberi,1,t005532
 1bbe9d0b-c4a4-46d4-9a02-e8709672c72c,species,Plantae,"",Setaria pumila,1,t0055327,accepted
 4ecda1ec-902f-46a3-b2c4-3d5f3b71bfa6,species,Plantae,"",Setaria verticillata,1,t0055329,accepted
 8bdcb2bf-c23a-429a-a1c4-d2cab893d7d3,species,Plantae,"",Setaria viridis,1,t0055330,accepted
-948f32e6-bd3c-4627-9823-659d8db8ee56,species,Plantae,"",Setaria pallide-fusca,1,t0058251,not-accepted
+948f32e6-bd3c-4627-9823-659d8db8ee56,species,Plantae,"",Setaria pallide-fusca,1,t0075898,accepted
 3cb85dde-443a-4b28-8ab4-636560fd96d1,species,Plantae,"",Sinobambusa tootsik,1,t0055349,accepted
 432806b6-d67c-4fd7-bac2-e59f134ee7cb,species,Plantae,"",Sorghum propinquum,1,t0055408,accepted
 77a31124-86eb-4bce-929a-7ce281416064,species,Plantae,"",Sorghum sudanense,1,t0055409,accepted
@@ -2355,7 +2357,7 @@ c390eab4-381b-40c2-8142-e70237047e87,species,Plantae,"",Corydalis pallida,1,t005
 479ccc69-d15e-44de-8aa6-256e9185a8c5,species,Plantae,"",Akebia trifoliata,1,t0060889,accepted
 3d8baeb4-0961-4c6d-9589-2f47b03adf5e,species,Plantae,"",Stauntonia hexaphylla,1,t0055452,misapplied
 b1b43028-6f97-43ce-8342-1675588aa5f2,species,Plantae,"",Cocculus laurifolius,1,t0053078,not-accepted
-6edf8148-1181-469e-9127-260ec6f634d5,species,Plantae,"",Cocculus orbiculatus,1,t0073343,not-accepted
+6edf8148-1181-469e-9127-260ec6f634d5,species,Plantae,"",Cocculus orbiculatus,1,t0073343,accepted
 37d75d37-d20f-43ac-b07d-8cd60a0130a5,species,Plantae,"",Cocculus sarmentosus,1,t0073343,not-accepted
 6e582540-ecab-49c4-bf69-a4ed56dd29b8,species,Plantae,"",Pericampylus formosanus,1,t0031721,accepted
 f1f07a39-b64e-4aae-a8ab-f06009e3728e,species,Plantae,"",Sinomenium acutum,1,t0058259,accepted
@@ -2460,7 +2462,6 @@ c6c90b2e-2720-43b3-9e9b-78faeba1d1fa,species,Plantae,"",Cotyledon undulata,1,t00
 8f78b84f-ae28-4f17-81b6-b949991da0f0,species,Plantae,"",Haloragis micrantha,1,t0074215,accepted
 8b80d684-c8e5-45d7-9529-bed89f0f0d61,species,Plantae,"",Myriophyllum aquaticum,1,t0054524,accepted
 63343fb7-f9f0-4091-bbff-5e24c093edab,species,Plantae,"",Myriophyllum dicoccum,1,t0054525,accepted
-e642f93e-ff49-4713-8db8-8bfaa755e9a0,species,Plantae,"",Myriophyllum spicatum,1,t0054526,accepted
 f69cf095-383e-4d6f-b253-c65ea2adb241,species,Plantae,"",Ampelopsis japonica,1,t0052591,accepted
 3d836993-089b-4dfe-b846-c75e9141b528,species,Plantae,"",Ampelopsis delavayana,1,t0052589,accepted
 31c8a75b-936b-4c94-94a9-4bc2cf06fdde,species,Plantae,"",Causonis japonica,1,t0052897,accepted
@@ -2485,7 +2486,7 @@ a7c0bf50-6e06-4134-b1a0-ba2380e3823a,species,Plantae,"",Columella tenuifolia,1,t
 08aac10d-75c8-4a7f-8161-9f48cdd67695,species,Plantae,"",Yua thomsonii,1,t0069834,accepted
 b0af96b7-87ae-48a2-b6eb-49539226c558,species,Plantae,"",Tribulus terrestris,1,t0055645,accepted
 541365c8-4127-489c-9a74-d4d69527666f,species,Plantae,"",Tribulus cistoides,1,t0055643,accepted
-6f0a065d-7fc3-4179-8ed2-fcabd7b6d772,species,Plantae,"",Acacia caesia,1,t0033548,accepted
+6f0a065d-7fc3-4179-8ed2-fcabd7b6d772,species,Plantae,"",Acacia caesia,1,t0033548,not-accepted
 2ac35556-9064-40df-8f74-f59f901f4461,species,Plantae,"",Acacia farnesiana,1,t0052525,accepted
 05e5ad08-6848-4641-863e-d2cc9f60b4a1,species,Plantae,"",Acacia albida,1,t0060763,accepted
 2773cebd-76a9-4f2a-9fb8-77448182baa8,species,Plantae,"",Acacia arabica,1,t0060764,accepted
@@ -2519,7 +2520,7 @@ d1cd1663-a607-4ee0-b142-524194c11fa6,species,Plantae,"",Amphicarpaea bracteata,1
 aa2e078f-826c-4f2b-abc1-7973fde6dffe,species,Plantae,"",Arachis hypogea,1,t0040216,not-accepted
 cb531897-d7b7-4cec-b8d8-590b0e56fcef,species,Plantae,"",Archidendron lucidum,1,t0040225,accepted
 5ab87a3e-c87b-46eb-8d6e-e0a26e59cb98,species,Plantae,"",Astragalus sinicus,1,t0040304,accepted
-b4d68e6d-03d6-4a4d-9b37-48b4f2944aa3,species,Plantae,"",Bauhinia championii,1,t0052696,not-accepted
+b4d68e6d-03d6-4a4d-9b37-48b4f2944aa3,species,Plantae,"",Bauhinia championii,1,t0052696,accepted
 d4532dab-566a-40dc-b782-5ba81a2fff17,species,Plantae,"",Bauhinia acuminata,1,t0072800,accepted
 ca3e65d2-d6a7-4b23-b5ec-7d816b7d35b2,species,Plantae,"",Bauhinia alba,1,t0040356,not-accepted
 fd9b8de1-d2b9-4ef9-b558-5f2a43312737,species,Plantae,"",Bauhinia vahlii,1,t0058979,not-accepted
@@ -2530,7 +2531,7 @@ fc6ccded-e29c-40fb-a846-2b8a0fb71d32,species,Plantae,"",Caesalpinia sappan,1,t00
 fca9780d-5744-4725-b137-3246ceaf0dab,species,Plantae,"",Caesalpinia tinctoria,1,t0072955,accepted
 fb49bf40-4d36-42b6-94b0-e552cc749ead,species,Plantae,"",Calliandra brevipes,1,t0072971,accepted
 338b1eed-6ecd-4ed2-8733-72db37832be1,species,Plantae,"",Calliandra surinamensis,1,t0072973,accepted
-e1473b77-4ab8-46d4-88d1-d39fda5ca568,species,Plantae,"",Callerya reticulata,1,t0103179,not-accepted
+e1473b77-4ab8-46d4-88d1-d39fda5ca568,species,Plantae,"",Callerya reticulata,1,t0103179,accepted
 72c2fe56-977c-4ec5-b957-3c1fec3a6c18,species,Plantae,"",Callerya cinerea,1,t0072970,accepted
 96072c68-f188-48aa-92b9-be1cb38d228d,species,Plantae,"",Campylotropis giraldii,1,t0040609,accepted
 d79dd499-9e48-4148-9c5b-fe7b0baea634,species,Plantae,"",Canavalia cathartica,1,t0040610,accepted
@@ -2561,17 +2562,17 @@ ae3fe242-5e97-4b50-a7dd-83978dfcac7b,species,Plantae,"",Dalbergia sissoo,1,t0053
 543db899-f05c-4ff3-80b4-af574b3864de,species,Plantae,"",Dendrolobium umbellatum,1,t0053338,accepted
 d2c0648a-fe37-4a41-85f7-d6919c6d17ec,species,Plantae,"",Derris canarensis,1,t0053341,not-accepted
 1eacceb6-fdd0-4e56-8c47-42f7cbdabc5c,species,Plantae,"",Derris malaccensis,1,t0073652,accepted
-e160df6b-984b-44ec-8c04-8c72ff992727,species,Plantae,"",Desmodium diffusum,1,t0053346,not-accepted
-400364da-33af-48a0-b627-8424517a7c7f,species,Plantae,"",Desmodium gangeticum,1,t0058943,not-accepted
+e160df6b-984b-44ec-8c04-8c72ff992727,species,Plantae,"",Desmodium diffusum,1,t0053346,accepted
+400364da-33af-48a0-b627-8424517a7c7f,species,Plantae,"",Desmodium gangeticum,1,t0137304,accepted
 cebf0f11-c30b-44ed-8913-05010ed78ecc,species,Plantae,"",Desmodium gracillimum,1,t0053347,not-accepted
-44925ead-ce16-42a8-9694-83d2f350b983,species,Plantae,"",Desmodium heterocarpon,1,t0053348,not-accepted
-24632fa5-5f52-481f-b67b-a00d152eb5db,species,Plantae,"",Desmodium heterophyllum,1,t0053349,not-accepted
+44925ead-ce16-42a8-9694-83d2f350b983,species,Plantae,"",Desmodium heterocarpon,1,t0053348,accepted
+24632fa5-5f52-481f-b67b-a00d152eb5db,species,Plantae,"",Desmodium heterophyllum,1,t0053349,accepted
 621c09a4-8d85-4f9b-9272-e627579223f2,species,Plantae,"",Desmodium microphyllum,1,t0053352,not-accepted
 577b6fc9-2c51-4b40-a8f6-ab4086bb6a3d,species,Plantae,"",Desmodium renifolium,1,t0053354,not-accepted
 ace7d6f5-92e0-45fb-942d-23720580e71f,species,Plantae,"",Desmodium scorpiurus,1,t0058944,accepted
 55b26890-0746-40ec-9260-28e4b9ebf138,species,Plantae,"",Desmodium sequax,1,t0053355,not-accepted
 cde315b4-06f2-4732-acd5-d2c550740c46,species,Plantae,"",Desmodium tortuosum,1,t0053356,accepted
-ee9e432a-c363-4485-af85-790945ab9a2a,species,Plantae,"",Desmodium triflorum,1,t0053357,not-accepted
+ee9e432a-c363-4485-af85-790945ab9a2a,species,Plantae,"",Desmodium triflorum,1,t0053357,accepted
 2f5688bf-da92-4763-a201-2a82c4d737a5,species,Plantae,"",Desmodium uncinatum,1,t0053358,accepted
 83852268-7262-424f-83fa-7d0379c852c8,species,Plantae,"",Desmodium zonatum,1,t0053360,not-accepted
 37ce8df6-d37b-4891-a06e-b08224b36d2f,species,Plantae,"",Dolichos lablab,1,t0054154,not-accepted
@@ -3088,7 +3089,7 @@ f8747cf1-2464-4da4-a0af-d3f9007c11ca,species,Plantae,"",Vernicia montana,1,t0049
 173d8879-aff0-497e-bd2a-f44ce234b0cc,species,Plantae,"",Linum usitatissimum,1,t0054255,accepted
 f6399e0c-1e96-4527-a74c-ea67a2bee3f8,species,Plantae,"",Linum grandiflorum,1,t0074596,accepted
 ee78be6c-6ee2-4d59-b4a8-db2e310aaf3f,species,Plantae,"",Antidesma hiiranense,1,t0060996,accepted
-f14f4128-2c4c-45b3-a9f9-cf66d2a64d10,species,Plantae,"",Antidesma pentandrum,1,t0040199,not-accepted
+f14f4128-2c4c-45b3-a9f9-cf66d2a64d10,species,Plantae,"",Antidesma pentandrum,1,t0137302,accepted
 79281131-4899-4a5d-b615-fb8a45339bae,species,Plantae,"",Breynia fruticosa,1,t0072911,accepted
 2b6fe470-d4ee-4afa-a7df-7518d8545de5,species,Plantae,"",Breynia nivosa,1,t0040448,not-accepted
 3e9c26ae-85ec-4195-bb0e-e31b8e94826b,species,Plantae,"",Bridelia balansae,1,t0040450,accepted
@@ -3209,7 +3210,7 @@ d6acdaf9-a366-48d1-a0b0-a4406fc8eb10,species,Plantae,"",Melastoma affine,1,t0046
 ac4c5be8-60ec-44f8-8e17-fab5f45a221e,species,Plantae,"",Otanthera scaberrima,1,t0046120,accepted
 47e3f669-371f-4a44-8eec-678284fdc04b,species,Plantae,"",Pachycentria formosana,1,t0046121,not-accepted
 751026be-aa78-47c0-8661-0c5cb58d75cb,species,Plantae,"",Euscaphis japonica,1,t0053665,not-accepted
-c1003f3f-2814-443c-a8c6-1ebd325f026e,species,Plantae,"",Turpinia formosana,1,t0055696,not-accepted
+c1003f3f-2814-443c-a8c6-1ebd325f026e,species,Plantae,"",Turpinia formosana,1,t0055696,accepted
 8d4eccf9-7d96-4d41-b379-11a448609249,species,Plantae,"",Turpinia ovalifolia,1,t0055697,not-accepted
 ac191cce-0f71-4125-9b9d-67a0ef33b25c,species,Plantae,"",Turpinia ternata,1,t0055698,not-accepted
 42063fd1-9481-450b-aec8-410f19f643e9,species,Plantae,"",Melastoma dodecandrum,1,t0074764,accepted
@@ -3355,7 +3356,7 @@ ed0244fb-d431-4292-adf2-9251165e061e,species,Plantae,"",Wikstroemia mononectaria
 0988a87a-1503-47e3-a7e9-bd0aec167b68,species,Plantae,"",Tropaeolum majus,1,t0055686,accepted
 62f77a8b-6639-4293-8569-9413092560ef,species,Plantae,"",Moringa oleifera,1,t0074849,accepted
 4c70ebe3-9403-49de-a595-0713a29074ed,species,Plantae,"",Capparis acutifolia,1,t0040621,accepted
-3214b8cd-707e-4341-a969-2b46137af0a0,species,Plantae,"",Capparis sabiaefolia,1,t0052798,not-accepted
+3214b8cd-707e-4341-a969-2b46137af0a0,species,Plantae,"",Capparis sabiaefolia,1,t0052798,accepted
 ff4422bc-c3c9-429e-8f46-8553b21b27e3,species,Plantae,"",Capparis zeylanica,1,t0073038,accepted
 30dcb921-20c8-4837-b36a-c091d0f8b3b7,species,Plantae,"",Capparis horrida,1,t0073035,accepted
 8c35b3ac-ae23-4d6b-ad7d-465e1f5bed24,species,Plantae,"",Sida chinensis,1,t0104519,accepted
@@ -3427,7 +3428,7 @@ b4b0f0b2-80a0-4be0-9e06-af2d36077b6c,species,Plantae,"",Fagopyrum cymosum,1,t005
 d3d3769a-5ab7-4549-85ad-82653ac9d915,species,Plantae,"",Koenigia delicatula,1,t0074465,accepted
 276f487b-9de1-4dad-84b3-3a71406a2794,species,Plantae,"",Koenigia nepalensis,1,t0054921,misapplied
 71cad823-c02c-4d2b-a3c1-6a8417275ea3,species,Plantae,"",Persicaria barbata,1,t0075187,accepted
-502d7e3e-d8a3-4f28-bd9f-329e41dd1d84,species,Plantae,"",Persicaria chinensis,1,t0058947,accepted
+502d7e3e-d8a3-4f28-bd9f-329e41dd1d84,species,Plantae,"",Persicaria chinensis,1,t0058947,not-accepted
 878f25c7-e151-40b6-bae1-ddc639d14204,species,Plantae,"",Persicaria foliosa,1,t0058950,accepted
 59132b75-6686-41ec-a73f-91d9faa9b306,species,Plantae,"",Persicaria hydropiper,1,t0058953,accepted
 b5737b12-4e7d-48e3-bb07-d674faf449de,species,Plantae,"",Persicaria japonica,1,t0058954,accepted
@@ -3451,7 +3452,7 @@ d1b3731d-a138-4cc7-9c0b-60532b724240,species,Plantae,"",Rumex acetosa,1,t0055166
 84ffe9fb-c500-461c-982a-36b5d3c4179f,species,Plantae,"",Rumex nipponicus,1,t0055171,not-accepted
 0af6d80e-02b2-4548-a747-191fe0be2674,species,Plantae,"",Rumex trisetifer,1,t0055173,accepted
 db261f71-66ca-432e-aecf-ef1a88cfa419,species,Plantae,"",Rumex microcarpus,1,t0055170,accepted
-544704b7-8fb4-427f-9e65-1b0c364ceb91,species,Plantae,"",Drosera indica,1,t0053448,accepted
+544704b7-8fb4-427f-9e65-1b0c364ceb91,species,Plantae,"",Drosera indica,1,t0053448,misapplied
 720ba335-c307-47c8-9ccb-22334d77b6fc,species,Plantae,"",Drosera peltata,1,t0053449,accepted
 26791eeb-5cd3-463a-960f-1be4e3729b8c,species,Plantae,"",Drosera spathulata,1,t0053450,accepted
 9a88ce4a-e711-423e-b3c0-35f2324ea77e,species,Plantae,"",Drosera rotundifolia,1,t0073759,accepted
@@ -3672,7 +3673,7 @@ a5340940-87bd-4421-ac32-7446d0671762,species,Plantae,"",Palaquium gutta,1,t00750
 d38fa2e0-df8c-4fc0-8cc7-2b7da6b3f89a,species,Plantae,"",Synsepalum dulcificum,1,t0055520,accepted
 3ed9f884-53b6-4613-b170-c2462256d7c2,species,Plantae,"",Chrysophyllum monopyrenum,1,t0073239,accepted
 4d871240-71ad-4619-801f-51b7fd54f709,species,Plantae,"",Mimusops elengi,1,t0074824,accepted
-f08d953d-a6f6-417f-9224-f1f5dcc10172,species,Plantae,"",Lucuma nervosa,1,t0054325,not-accepted
+f08d953d-a6f6-417f-9224-f1f5dcc10172,species,Plantae,"",Lucuma nervosa,1,t0137298,accepted
 ecc7cbcd-3908-4660-95cd-54177aaf10e8,species,Plantae,"",Diospyros ferrea,1,t0053417,accepted
 f4bfac1d-f984-4d92-b1e3-ed57409f8300,species,Plantae,"",Diospyros japonica,1,t0053419,accepted
 01126ad2-62a2-48a1-8385-5a5159ca01d3,species,Plantae,"",Diospyros kaki,1,t0053420,accepted
@@ -3742,7 +3743,7 @@ cb9e3876-4462-43a8-bfe7-55ffa3d9d0f7,species,Plantae,"",Symplocos trichoclada,1,
 0d5b2e37-6c1c-4b25-8a5a-eafe013359e8,species,Plantae,"",Symplocos pendula,1,t0058322,misapplied
 28492608-1d73-454c-9b20-30f595be82fa,species,Plantae,"",Shortia rotundifolia,1,t0075901,accepted
 9aa502fd-f739-4e69-9d6c-693857c1006e,species,Plantae,"",Styrax matsumurae,1,t0058312,not-accepted
-256a9e87-fcfb-40b6-8aaf-662f6a60065a,species,Plantae,"",Styrax suberifolius,1,t0055481,not-accepted
+256a9e87-fcfb-40b6-8aaf-662f6a60065a,species,Plantae,"",Styrax suberifolius,1,t0055481,accepted
 90422238-15f0-42ed-876f-cdfb1a732b07,species,Plantae,"",Actinidia rufa,1,t0033594,accepted
 8e81f9c6-f290-4a27-a946-74013a27a75d,species,Plantae,"",Saurauia tristyla,1,t0075750,accepted
 fdb8b9e5-877b-47dc-a533-934d3b095411,species,Plantae,"",Chimaphila japonica,1,t0052970,accepted
@@ -3792,7 +3793,7 @@ aba79f5f-1023-4356-b9e3-303a3bb6f51e,species,Plantae,"",Galium trifidum,1,t00537
 c0e82b60-4b92-4759-a8e8-52303a0ce7a9,species,Plantae,"",Ixora chinensis,1,t0054107,accepted
 e99d557f-4c85-4548-86d5-f4f15380ba4f,species,Plantae,"",Ixora rugosula,1,t0074402,accepted
 d7c28962-e474-4953-abe0-5fd17f4c75cb,species,Plantae,"",Pavetta indica,1,t0054729,accepted
-9770df00-97ee-4279-a622-4b1556b5a7c0,species,Plantae,"",Hedyotis butensis,1,t0053904,accepted
+9770df00-97ee-4279-a622-4b1556b5a7c0,species,Plantae,"",Hedyotis butensis,1,t0053904,not-accepted
 5f64df2c-73e6-4721-b4bd-fb4b1ee2fdb6,species,Plantae,"",Hedyotis uncinella,1,t0053905,accepted
 a3dbf6dc-1e37-4f4f-8f4d-a95730017e69,species,Plantae,"",Hedyotis kuraruensis,1,t0105499,accepted
 b7b3e6f0-748b-4047-879b-44a63dd2bbd8,species,Plantae,"",Tarenna gracilipes,1,t0058343,accepted
@@ -3949,7 +3950,7 @@ a97efe39-349f-40b2-bcb4-8cbeddbcfb0b,species,Plantae,"",Anchusa capensis,1,t0060
 0068f4fc-58e8-4028-aa38-632e1b582746,species,Plantae,"",Heliotropium formosanum,1,t0053913,not-accepted
 becf74da-fd1e-4be1-893b-5130166b3f00,species,Plantae,"",Heliotropium indicum,1,t0053914,accepted
 856bcce8-61a0-4556-bf95-371399ae9496,species,Plantae,"",Heliotropium procumbens,1,t0074255,not-accepted
-e1621ea9-9808-482a-bebe-1f5017df25eb,species,Plantae,"",Heliotropium foertherianum,1,t0053912,accepted
+e1621ea9-9808-482a-bebe-1f5017df25eb,species,Plantae,"",Heliotropium foertherianum,1,t0053912,not-accepted
 0e0e71fd-6a15-4fae-8aa5-b4b8fd9b6715,species,Plantae,"",Heliotropium peruvianum,1,t0074254,accepted
 7da5d720-ed69-4b70-80ed-7671d61e4f85,species,Plantae,"",Wrightia pubescens,1,t0136155,accepted
 8b940c75-9599-4ca4-bd5c-15494b511ad3,species,Plantae,"",Ehretia acuminata,1,t0053475,accepted
@@ -3988,9 +3989,7 @@ f955048e-cdcf-4aab-bb71-facf2a61cc6d,species,Plantae,"",Merremia aegyptia,1,t005
 3a154fa9-540e-4a92-bf1d-5b789a5c5727,species,Plantae,"",Xenostegia tridentata,1,t0057510,accepted
 c835a8dc-e4b9-488e-a7e2-591e4b5acb86,species,Plantae,"",Solanum diphyllum,1,t0055382,accepted
 2ec1ce30-e9bc-4e53-8ab7-0cd3ba588d28,species,Plantae,"",Solanum luzoniense,1,t0033499,not-accepted
-0185e9c5-f889-4df4-b092-804f1b756ef8,species,Plantae,"",Solanum lyratum,1,t0055385,accepted
 a316fcc8-9257-4f32-a989-6d1583599ac5,species,Plantae,"",Solanum muricatum,1,t0055388,accepted
-b26a8c3f-f9ff-495a-aa69-a0ab2d55f7d3,species,Plantae,"",Solanum nigrum,1,t0055389,accepted
 a845b4a9-c356-4c06-955d-c3645e738b75,species,Plantae,"",Solanum peikuoensis,1,t0033495,not-accepted
 3325d53b-871c-4823-8b68-3888afbde04a,species,Plantae,"",Solanum pseudocapsicum,1,t0055391,accepted
 2d7ffca3-8ffc-44de-a607-c634a6f456c7,species,Plantae,"",Solanum seaforthianum,1,t0033517,accepted
@@ -4113,7 +4112,7 @@ c17039fb-2af1-4549-94bd-edc8b5c34461,species,Plantae,"",Torenia benthamiana,1,t0
 082f58cb-48c2-4f2f-a375-f59936824936,species,Plantae,"",Torenia concolor,1,t0055622,accepted
 c0cdebfe-39db-4391-bbbb-37c96e1ca4f7,species,Plantae,"",Torenia flava,1,t0055623,accepted
 f5f018d8-a6bb-4a17-bab1-73baa6237b5f,species,Plantae,"",Vandellia anagallis,1,t0058405,not-accepted
-a49b7c69-4580-46e9-b7b3-99cbc57634de,species,Plantae,"",Vandellia viscosa,1,t0054254,not-accepted
+a49b7c69-4580-46e9-b7b3-99cbc57634de,species,Plantae,"",Vandellia viscosa,1,t0054254,accepted
 cc790ab8-d7a9-47a9-8a20-e1ac3a01618e,species,Plantae,"",Sesamum indicum,1,t0055317,accepted
 2d8c0bb9-6214-4f33-85f9-d2730476e57a,species,Plantae,"",Justicia brandegeeana,1,t0054133,accepted
 ed33f8c0-9eb7-46de-b760-8fded54aa290,species,Plantae,"",Justicia quadrifaria,1,t0058104,accepted
@@ -4329,7 +4328,7 @@ aaf14dcd-dfc1-4622-97b2-18bc10e40ce3,species,Plantae,"",Adenophora morrisonensis
 733c0d17-6940-4773-a0ee-e93e35333ab1,species,Plantae,"",Nymphoides coreana,1,t0033519,accepted
 3c4355c4-3fa7-4ac8-980d-fa1ea0baa2ff,species,Plantae,"",Nymphoides hydrophylla,1,t0054598,accepted
 14b66037-d797-48d5-8ff3-e8cbe07aea6f,species,Plantae,"",Nymphoides lungtanensis,1,t0054600,accepted
-7d0de135-32e7-4688-989b-7e70d04e065c,species,Plantae,"",Nymphoides cristata,1,t0136527,accepted
+7d0de135-32e7-4688-989b-7e70d04e065c,species,Plantae,"",Nymphoides cristata,1,t0054598,not-accepted
 6bee055b-2582-4e1a-9ab7-acc9a7f1e3b5,species,Plantae,"",Calogyne chinensis,1,t0052785,not-accepted
 62d5fbaa-afb8-4e6a-a541-d0bc90d77c75,species,Plantae,"",Senecio cruentus,1,t0075885,accepted
 25800bf5-efa3-4866-b5c7-a590d9170ce4,species,Plantae,"",Senecio inaequidens,1,t0055309,accepted
@@ -4406,6 +4405,7 @@ afc1f6d0-2ff3-4f40-8e97-c86b7d1f64fc,species,Plantae,"",Erigeron canadensis,1,t0
 a668dc66-eec0-4214-a151-b7227b082e10,species,Plantae,"",Erigeron thunbergii,1,t0129596,accepted
 34d7ffb5-f08e-47d6-b7ac-69aa18561738,species,Plantae,"",Gaillardia aristata,1,t0074073,accepted
 f46e708d-8433-47a5-8d00-7601e7f59593,species,Plantae,"",Helenium tenuifolium,1,t0074248,accepted
+9164c378-ef51-4423-a166-1a979c73a97d,species,Plantae,"",Bidens alba,1,t0137979,accepted
 9096f6eb-f17e-460c-a02f-4cacd594695f,species,Plantae,"",Aster turbinatus,1,t0052669,accepted
 090c8763-dcdb-4bb2-9f6e-33aaed66ba9b,species,Plantae,"",Helianthus annuus,1,t0053906,accepted
 30e0d224-fa35-40d4-8a3e-cd3c5a0cced1,species,Plantae,"",Helianthus cucumerifolius,1,t0057989,not-accepted
@@ -4628,7 +4628,7 @@ a93ae7ea-5292-4b7c-a59b-ddcac15a6963,infraspecies,Plantae,"",Microlepia marginat
 59cb22a9-9a94-4696-ac01-f23a32713165,infraspecies,Plantae,"",Ceratopteris gaudichaudii vulgaris,1,t0086567,accepted
 480993a9-6956-4c40-b797-aecb1dd2729f,infraspecies,Plantae,"",Pteris dimorpha dimorpha,1,t0086568,accepted
 cff9fe7d-c97f-47d1-b6d2-931ae1369c09,infraspecies,Plantae,"",Adiantum roborowskii taiwanianum,1,t0026558,not-accepted
-fcdfefa0-2b19-4c3e-a52c-08320a04bacd,infraspecies,Plantae,"",Athyrium delavayi subrigescens,1,t0040308,accepted
+fcdfefa0-2b19-4c3e-a52c-08320a04bacd,infraspecies,Plantae,"",Athyrium delavayi subrigescens,1,t0040308,not-accepted
 88f341cb-83e1-4d0a-b18b-749f36c23b74,infraspecies,Plantae,"",Athyrium oppositipinnum pubescens,1,t0040311,not-accepted
 cd7d1f6f-4763-4ed2-9044-33cb81dd83a2,infraspecies,Plantae,"",Diplazium esculentum pubescens,1,t0086578,accepted
 25dad177-8518-4cb8-9ee2-bf2490f97127,infraspecies,Plantae,"",Arachniodes rhomboidea rhomboidea,1,t0086571,not-accepted
@@ -4667,7 +4667,7 @@ ce85e6b5-7895-4322-ab6f-5c8c5dfd69c7,infraspecies,Plantae,"",Cheirostylis tortil
 78ca7ae9-9cf8-401b-b0f9-582b3b8a08bf,infraspecies,Plantae,"",Dioscorea japonica oldhamii,1,t0087368,accepted
 e08052fb-9987-4514-b44e-da12d4f3980c,infraspecies,Plantae,"",Paris polyphylla stenophylla,1,t0058696,not-accepted
 56ec7ab1-5346-4e5a-a9b5-a9557dcdf1ca,infraspecies,Plantae,"",Paris polyphylla taitungensis,1,t0058696,not-accepted
-4539d087-5ff6-4896-9ba3-0eee8d91c775,infraspecies,Plantae,"",Smilax planipedunculata raishaensis,1,t0055361,not-accepted
+4539d087-5ff6-4896-9ba3-0eee8d91c775,infraspecies,Plantae,"",Smilax planipedunculata raishaensis,1,t0087047,not-accepted
 157c360a-8734-4573-bac0-dcf51499a195,infraspecies,Plantae,"",Lilium longiflorum scabrum,1,t0086546,accepted
 bc68010f-81c0-4a61-b051-1cb29f666dd4,infraspecies,Plantae,"",Tricyrtis formosana grandiflora,1,t0055655,not-accepted
 cb2caf47-7949-4f53-bcc5-f071dd73fa98,infraspecies,Plantae,"",Tricyrtis formosana lasiocarpa,1,t0105443,not-accepted
@@ -4777,7 +4777,7 @@ cccd1bcf-6b4c-42de-aab5-367ee64b960a,infraspecies,Plantae,"",Themeda caudata mat
 a4d6b623-a10b-4722-9bc9-ec7c3542d139,infraspecies,Plantae,"",Zea mays rugosa,1,t0087116,accepted
 b9f079bb-37d4-43ab-8e79-9586dc973ca2,infraspecies,Plantae,"",Corydalis pallida sparsimamma,1,t0058865,accepted
 f5cb06ca-8e7b-409e-9e29-c97c401c5058,infraspecies,Plantae,"",Stauntonia obovata angustata,1,t0103677,accepted
-46e19b3f-714e-43b1-af02-ff15b3d766b2,infraspecies,Plantae,"",Stephania japonica hispidula,1,t0087062,not-accepted
+46e19b3f-714e-43b1-af02-ff15b3d766b2,infraspecies,Plantae,"",Stephania japonica hispidula,1,t0087062,accepted
 968786d0-f30d-4963-8a2b-543ac4a68105,infraspecies,Plantae,"",Aconitum fukutomei fukutomei,1,t0086593,accepted
 f6bca131-1bf6-48b3-8a7e-fc0a8f2d7f09,infraspecies,Plantae,"",Aconitum fukutomei formosanum,1,t0086592,accepted
 75cb0e2e-b7bd-461c-a2a1-083050fb4323,infraspecies,Plantae,"",Clematis chinensis chinensis,1,t0058830,accepted
@@ -4790,7 +4790,7 @@ e19602d8-6b0a-4dcf-9a95-aee45ef8e906,infraspecies,Plantae,"",Thalictrum urbainii
 b2e96684-aef0-430e-88e0-da4fb9633e86,infraspecies,Plantae,"",Buxus microphylla sinica tarokoensis,1,t0087357,accepted
 8c7a7f60-a164-4e9e-ae82-53f18984fbcf,infraspecies,Plantae,"",Chrysosplenium lanuginosum formosanum,1,t0058808,accepted
 81b059ba-1391-4efd-9462-61bc4e52837f,infraspecies,Plantae,"",Ampelopsis brevipedunculata ciliata,1,t0052590,not-accepted
-4cd674e6-efc8-4f7d-a8d2-d4e5f3825d27,infraspecies,Plantae,"",Ampelopsis brevipedunculata hancei,1,t0086610,not-accepted
+4cd674e6-efc8-4f7d-a8d2-d4e5f3825d27,infraspecies,Plantae,"",Ampelopsis brevipedunculata hancei,1,t0086610,accepted
 d46bc73a-2cb5-4a40-a0be-178da6069dc0,infraspecies,Plantae,"",Ampelopsis cantoniensis cantoniensis,1,t0086611,accepted
 78b61120-252a-48a7-a66d-f640dd5071d8,infraspecies,Plantae,"",Ampelopsis glandulosa heterophylla,1,t0136506,accepted
 1189b32a-3e8c-41f0-b84b-b3ac19fbb730,infraspecies,Plantae,"",Parthenocissus himalayana rubrifolia,1,t0086926,accepted
@@ -4804,10 +4804,10 @@ b0abc07c-d2a2-4fef-ba8c-b8c8e84caa9e,infraspecies,Plantae,"",Dichanthium annulat
 daeab5ca-731d-4d4e-bd14-e68a7d5cf71d,infraspecies,Plantae,"",Alysicarpus vaginalis taiwanensis,1,t0086608,accepted
 25008ea5-6d11-4f1f-92f0-6266f69ce9b4,infraspecies,Plantae,"",Amphicarpaea bracteata edgeworthii japonica,1,t0086613,accepted
 b8152fb5-6a55-42a4-b43d-3148cef40e36,infraspecies,Plantae,"",Bauhinia variegata candida,1,t0040356,not-accepted
-fa001640-88c1-4c08-8237-ce92f146dfc8,infraspecies,Plantae,"",Chamaecrista nictitans patellaria,1,t0058769,not-accepted
+fa001640-88c1-4c08-8237-ce92f146dfc8,infraspecies,Plantae,"",Chamaecrista nictitans patellaria,1,t0137358,accepted
 eba047f3-105b-47e7-9105-a4a3a8f2f3cc,infraspecies,Plantae,"",Crotalaria pallida obovata,1,t0058877,accepted
 e88dc28f-7b4a-431e-a7f7-c7da4bba9f1d,infraspecies,Plantae,"",Desmodium heterocarpon heterocarpon,1,t0102096,not-accepted
-71c0e4cf-40d8-4d3b-be30-46542b5c167c,infraspecies,Plantae,"",Desmodium heterocarpon strigosum,1,t0086563,not-accepted
+71c0e4cf-40d8-4d3b-be30-46542b5c167c,infraspecies,Plantae,"",Desmodium heterocarpon strigosum,1,t0086563,accepted
 b9d4a38b-e459-418a-8be0-c2621b17af52,infraspecies,Plantae,"",Dumasia villosa bicolor,1,t0084596,accepted
 399164c1-5cfe-4b3c-91c0-2f24c8059955,infraspecies,Plantae,"",Entada phaseoloides phaseoloides,1,t0102665,accepted
 6f80b56e-9c59-43aa-b4f1-272d3ed69ff1,infraspecies,Plantae,"",Entada phaseoloides tonkinensis,1,t0046111,not-accepted
@@ -4907,7 +4907,7 @@ c68fed92-900b-4206-8fff-966d2b0afe29,infraspecies,Plantae,"",Hibiscus indicus in
 592120c0-c104-4fc9-8dcd-c3dfc8918522,infraspecies,Plantae,"",Sida rhombifolia insularis,1,t0084631,not-accepted
 b29a9368-55a5-4f5c-b146-1f45e596776f,infraspecies,Plantae,"",Sida rhombifolia maderensis,1,t0087043,accepted
 03b5be73-6fd9-4956-b363-fce28caffe00,infraspecies,Plantae,"",Daphne kiusiana atrocaulis,1,t0086766,accepted
-bfb65faf-ff1b-49ed-9446-f3cfbb31473a,infraspecies,Plantae,"",Capparis micracantha henryi,1,t0040622,not-accepted
+bfb65faf-ff1b-49ed-9446-f3cfbb31473a,infraspecies,Plantae,"",Capparis micracantha henryi,1,t0040622,accepted
 2edcb3f8-0482-46de-8142-02bac13af11c,infraspecies,Plantae,"",Crateva adansonii formosensis,1,t0053153,accepted
 e7766af7-7c00-445b-a777-b8da24c82d9c,infraspecies,Plantae,"",Arabidopsis lyrata kamtschatica,1,t0085089,not-accepted
 bf1cde2f-e3e1-4e06-a539-12e4deaaebfc,infraspecies,Plantae,"",Brassica oleracea capitata,1,t0040443,not-accepted
@@ -5109,7 +5109,7 @@ cdd3f400-3b51-410d-bf33-af9b8a4a6569,species,Plantae,"",Plagiochasma intermedium
 fa49b948-69a2-426e-99b5-1830c7b82929,species,Plantae,"",Plagiochasma pterospermum,1,t0075344,accepted
 e0151b00-2cfc-439c-bd09-734756d09f7c,species,Plantae,"",Reboulia hemisphaerica,1,t0075612,accepted
 91336e5c-c4e0-4e0d-acf4-65786cffd465,species,Plantae,"",Monosolenium tenerum,1,t0074842,accepted
-a6898663-f583-45cd-9fe5-1c9a529bfe19,species,Plantae,"",Conocephalum japonicum,1,t0073438,accepted
+a6898663-f583-45cd-9fe5-1c9a529bfe19,species,Plantae,"",Conocephalum japonicum,1,t0073438,not-accepted
 5d2b80da-10f3-4424-8c7e-215df187b3f4,species,Plantae,"",Targionia hypophylla,1,t0069532,accepted
 975fa78f-59f4-4bf6-8741-e449ad8503da,species,Plantae,"",Dumortiera hirsuta,1,t0073767,accepted
 65f3babb-a802-492d-bc5e-639c760a8d2b,species,Plantae,"",Riccia glauca,1,t0075684,accepted
@@ -5217,9 +5217,10 @@ c1e8ea23-3558-4b15-b08c-0c6d2a18e1d8,species,Plantae,"",Lejeunea pallidevirens,1
 3fec652f-ab4f-4114-b82b-6faef39ce5f6,species,Plantae,"",Lejeunea wightii,1,t0074532,accepted
 abf5e84f-b612-43a5-b800-601885b3879a,species,Plantae,"",Leptolejeunea elliptica,1,t0074548,accepted
 e03db735-49b5-4eab-ba14-ff5271870339,species,Plantae,"",Leptolejeunea epiphylla,1,t0074550,accepted
-6463a95c-03da-4252-b95e-bb6ed1359ad5,species,Plantae,"",Leucolejeunea paroica,1,t0074572,accepted
+6463a95c-03da-4252-b95e-bb6ed1359ad5,species,Plantae,"",Leucolejeunea paroica,1,t0073178,not-accepted
 4ed6ba64-fa2d-445b-9954-5272ebb293be,species,Plantae,"",Mastigolejeunea auriculata,1,t0074748,accepted
 1003398f-4255-4815-ada3-46add7495b61,species,Plantae,"",Metalejeunea cucullata,1,t0074781,accepted
+ad074ba3-204b-4914-982c-2e4a6acdc4bf,species,Plantae,"",Microlejeunea punctiformis,1,t0137391,accepted
 9d8b4dca-9693-4816-9fea-bbbe9020e43c,species,Plantae,"",Microlejeunea ulicina,1,t0074816,accepted
 0d28fdd7-443a-41ef-a2fe-0d225142a278,species,Plantae,"",Ptychanthus striatus,1,t0075530,accepted
 8873890c-4ca7-4980-ba64-ca16ef082780,species,Plantae,"",Pycnolejeunea minutilobula,1,t0075535,accepted
@@ -5235,8 +5236,9 @@ dc47405b-e611-4bcb-9bbe-d552aab3276f,species,Plantae,"",Trichocolea merrillana,1
 f3654a37-507a-45db-a172-e303bfb98d1c,species,Plantae,"",Bazzania conophylla,1,t0072808,accepted
 40ed0cfb-441d-46e4-8e45-799773d14411,species,Plantae,"",Bazzania imbricata,1,t0072810,accepted
 c40c50e7-038e-474c-bd67-e37b48fba351,species,Plantae,"",Bazzania magna,1,t0072812,accepted
-aaa82e2d-a86b-41ac-8cb4-8bdc90bffb52,species,Plantae,"",Bazzania oshimensis,1,t0072813,accepted
-81af858a-f409-4dc1-8b10-f5207fa4165e,species,Plantae,"",Bazzania pearsonii,1,t0072815,accepted
+7098695c-1383-4e38-8098-d2545ffb18c1,species,Plantae,"",Bazzania mayebarae,1,t0072806,misapplied
+aaa82e2d-a86b-41ac-8cb4-8bdc90bffb52,species,Plantae,"",Bazzania oshimensis,1,t0072813,not-accepted
+81af858a-f409-4dc1-8b10-f5207fa4165e,species,Plantae,"",Bazzania pearsonii,1,t0072806,misapplied
 039a0d80-97cc-4c78-bda9-f7970dc3e78b,species,Plantae,"",Bazzania revoluta,1,t0072817,accepted
 0fdad5ae-9f7a-4490-9cfe-eabf516c7ac9,species,Plantae,"",Bazzania sikkimensis,1,t0072819,accepted
 e3404707-e213-4e25-91cc-a8b00b1ca858,species,Plantae,"",Bazzania tricrenata,1,t0072821,accepted
@@ -5255,6 +5257,7 @@ fe44e71c-5a90-43f3-9c89-f76ea125b210,species,Plantae,"",Gottschelia schizopleura
 a45f29cc-1280-4d2f-abf2-730322840e61,species,Plantae,"",Diplophyllum taxifolium,1,t0073724,accepted
 465c0eeb-4a89-46bc-9a2f-c36061c03fd0,species,Plantae,"",Scapania ciliata,1,t0075754,accepted
 8644d4dc-e13b-431a-87ab-b8d73733c5fe,species,Plantae,"",Scapania ferruginea,1,t0075757,accepted
+f5f9c575-a97f-44dd-b5c5-8fb8b62c6d4e,species,Plantae,"",Scapania glaucoviridis,1,t0137392,accepted
 6ad29986-72b5-46ed-bd67-3dc0990901b3,species,Plantae,"",Scapania griffithii,1,t0075759,accepted
 a1c21498-1989-44d7-847d-0f322647034b,species,Plantae,"",Scapania ligulata,1,t0075761,accepted
 5c8b4973-73ea-4f68-bd5a-2ee591f854cd,species,Plantae,"",Scapania nemorea,1,t0075763,accepted
@@ -5282,6 +5285,8 @@ b6eee886-d0fe-4e60-9754-b49cd7d820d6,species,Plantae,"",Schistochila blumei,1,t0
 d64d916f-64c0-4dd0-91b6-86168f9e40b2,species,Plantae,"",Mastigophora woodsii,1,t0074751,accepted
 15c5ccf1-0db9-403c-940a-d32b6a9af4ab,species,Plantae,"",Herbertus dicranus,1,t0074265,accepted
 5344a838-f845-4773-bd0e-dc9b05d885a3,species,Plantae,"",Herbertus kurzii,1,t0074266,accepted
+35ba5369-8881-4b86-b8e6-36c7eaab2f37,species,Plantae,"",Herbertus sakuraii,1,t0137385,accepted
+6a06d543-a1a7-4e92-83d1-391cc4108919,species,Plantae,"",Lepicolea yakusimensis,1,t0137388,accepted
 86f3303a-b365-4141-963b-ab5d8ddf352d,species,Plantae,"",Chiloscyphus ciliolatus,1,t0073191,accepted
 28fbcb94-4ef7-4b64-a7bc-8fdf7ed00d4b,species,Plantae,"",Chiloscyphus cuspidatus,1,t0074629,not-accepted
 b6042f9e-1fd2-4cb2-8389-877fa6f30d27,species,Plantae,"",Chiloscyphus minor,1,t0074633,not-accepted
@@ -5360,7 +5365,7 @@ a2320ae6-7e4f-4a82-a7a2-0672da828028,species,Plantae,"",Fissidens polypodioides,
 cd60c35a-d576-42f0-9cab-c78103a42f9c,species,Plantae,"",Fissidens tosaensis,1,t0057414,accepted
 e87f5357-520f-494d-9adc-aa4865c930af,species,Plantae,"",Fissidens zippelianus,1,t0057388,not-accepted
 2a3a211a-973c-4727-bb8d-33efe8a84787,species,Plantae,"",Fissidens anomalus,1,t0057383,accepted
-8fc5a0b7-f556-48b1-980c-46ad22f3fd09,species,Plantae,"",Campylopus japonicus,1,t0073023,accepted
+8fc5a0b7-f556-48b1-980c-46ad22f3fd09,species,Plantae,"",Campylopus japonicus,1,t0073023,not-accepted
 df60480d-62c8-4d50-8be1-d9ae62ee2055,species,Plantae,"",Campylopus subulatus,1,t0040606,accepted
 28bd9261-cee5-463a-b1f3-3b8aad5ac778,species,Plantae,"",Campylopus umbellatus,1,t0040607,accepted
 984558de-3b3f-446f-a280-d8da20e07f82,species,Plantae,"",Leucobryum boninense,1,t0058151,accepted
@@ -5467,13 +5472,13 @@ feb99cdd-2a56-4581-ac94-9dd4e04323bb,species,Plantae,"",Entodon viridulus,1,t007
 93c995a7-d83b-493c-b7d2-4cf377742cfb,species,Plantae,"",Himantocladium cyclophyllum,1,t0058011,accepted
 17c3a8e5-b880-41ef-a96f-58985e2566f6,species,Plantae,"",Homalia trichomanoides,1,t0058015,accepted
 86cd6c24-ad1f-4326-97dc-b43268e0872b,species,Plantae,"",Homaliodendron exiguum,1,t0058017,accepted
-8852c1f5-7020-4512-8da4-65e8ca16b1f6,species,Plantae,"",Homaliodendron scalpellifolium,1,t0074306,accepted
+8852c1f5-7020-4512-8da4-65e8ca16b1f6,species,Plantae,"",Homaliodendron scalpellifolium,1,t0058018,not-accepted
 41369a14-d1e5-4bd1-bd05-408936a782a9,species,Plantae,"",Homaliodendron microdendron,1,t0058020,accepted
 0cff83e1-da0d-488b-8e1c-20bb0e12f99b,species,Plantae,"",Neckera pennata,1,t0058606,accepted
 1c78cd2e-e7f9-4640-88f3-22c9de1b8b50,species,Plantae,"",Neckeropsis nitidula,1,t0058609,accepted
 e9bc9f79-60e3-4060-a1ce-ca194933989d,species,Plantae,"",Pinnatella ambigua,1,t0059010,accepted
 f7fc90b9-f6ea-4adb-abef-e0e6a43535e0,species,Plantae,"",Pinnatella taiwanensis,1,t0075293,accepted
-6f3cef2e-b70d-4793-9dcc-5599284129a3,species,Plantae,"",Thamnobryum subseriatum,1,t0069612,accepted
+6f3cef2e-b70d-4793-9dcc-5599284129a3,species,Plantae,"",Thamnobryum subseriatum,1,t0058376,accepted
 96971327-fd15-4cde-88cb-b0a990d4a71c,species,Plantae,"",Plagiothecium euryphyllum,1,t0059029,accepted
 7d38dbce-f069-498b-bafd-283121f11428,species,Plantae,"",Plagiothecium nemorale,1,t0059031,accepted
 8c4366c5-b657-4479-881e-14d545e112ba,species,Plantae,"",Calyptothecium philippinense,1,t0040576,not-accepted
@@ -5484,7 +5489,7 @@ c7308a14-ba22-4354-8496-93183c8b1e46,species,Plantae,"",Meteoriella soluta,1,t00
 5afd6a0c-6b96-459b-9261-af04a1443577,species,Plantae,"",Brotherella herbacea,1,t0072917,accepted
 8a533328-3403-4422-b658-b505bde1640e,species,Plantae,"",Gammiella tonkinensis,1,t0057449,accepted
 8033a78b-7fed-41bf-9e95-9b63881927e4,species,Plantae,"",Isocladiella surcularis,1,t0058082,accepted
-b2645f62-651c-4d9b-b421-902321931ce6,species,Plantae,"",Sematophyllum subhumile,1,t0058241,accepted
+b2645f62-651c-4d9b-b421-902321931ce6,species,Plantae,"",Sematophyllum subhumile,1,t0058241,misapplied
 0c257d13-3ab6-460b-91fc-6417e60f833f,species,Plantae,"",Abietinella abietina,1,t0060761,accepted
 e59c1baa-2103-49d4-8233-f2ae0fd3e6ba,species,Plantae,"",Claopodium aciculum,1,t0058825,accepted
 07f428ab-0583-42a3-af33-4bdf5ee704d8,species,Plantae,"",Claopodium gracillimum,1,t0073286,accepted
@@ -5513,7 +5518,7 @@ c14f27bb-8220-4db5-bcc2-00b926e2ebf0,infraspecies,Plantae,"",Marchantia paleacea
 b6fc8a79-25ca-4ad8-8af5-401e00349010,infraspecies,Plantae,"",Porella gracillima urogea,1,t0084619,accepted
 34a21f34-6b23-4bf0-9b31-5113c894acb1,infraspecies,Plantae,"",Porella obtusata macroloba,1,t0086960,accepted
 ae9079fa-c08d-40b4-bbd7-eab6e823fefb,infraspecies,Plantae,"",Frullania ternatensis nonappendiculata,1,t0086825,accepted
-35da1a5f-599f-49ac-9afc-f469a786a8e7,infraspecies,Plantae,"",Jubula hutchinsiae javanica,1,t0074432,not-accepted
+35da1a5f-599f-49ac-9afc-f469a786a8e7,infraspecies,Plantae,"",Jubula hutchinsiae javanica,1,t0137318,accepted
 ca0264eb-7418-40f5-9edd-91af64282d85,infraspecies,Plantae,"",Tuyamaella molischii taiwanensis,1,t0087099,accepted
 cb011d58-3599-41c6-a9ac-f764bbc69337,infraspecies,Plantae,"",Cephalozia catenulata nipponica,1,t0084586,accepted
 d9406fc1-6ca5-4ccd-9ef3-93d13f0179b5,infraspecies,Plantae,"",Heteroscyphus argutus brevidens,1,t0086848,accepted
@@ -5569,6 +5574,7 @@ c3b5ba9f-9645-4ac0-adef-e18bc8a1d91c,species,Plantae,"",Distimake cissoides,1,t0
 e6373d9d-6f0d-423a-9906-a7e347ec4441,species,Plantae,"",Astraea lobata,1,t0052671,accepted
 dda23863-c926-4aee-9f19-e999052e6324,order,Plantae,"",Pyramimonadales,1,t0001624,accepted
 c11559a1-499f-4214-9141-92b19e50ae63,species,Plantae,"",Aquarius cordifolius,1,t0046170,not-accepted
+c47f74f4-d7ba-423c-ae59-88068f710f92,infraspecies,Plantae,"",Wrightia pubescens laniti,1,t0138489,accepted
 d8f475b1-4b15-4fe9-ac79-8dd4a199f057,family,Plantae,"",Phyllophoraceae,1,t0005134,accepted
 38434328-b9b3-49b1-b4bc-2d75cf7f17d2,genus,Plantae,"",Ahnfeltiopsis,1,t0023128,accepted
 910d860d-11a2-42a1-8600-e5a002729468,family,Plantae,"",Lithophyllaceae,1,t0091687,accepted
@@ -5611,16 +5617,15 @@ c17a8b58-e32e-4509-8bae-7040ff96d5d8,infraspecies,Plantae,"",Goniophlebium amoen
 c1593ac7-3154-4db9-b98a-bb6f2db066c8,species,Plantae,"",Camphora micrantha,1,t0040593,accepted
 cdc13619-b59c-4d00-962a-6eced3fdf6db,infraspecies,Plantae,"",Spiranthes nivea papillata,1,t0102675,accepted
 5a18e93c-ca31-4771-8798-7d018e4316cd,species,Plantae,"",Vahlodea atropurpurea,1,t0099691,accepted
-57f6bffa-21bb-401f-9383-c49f5eeb5a47,species,Plantae,"",Tripidium arundinaceum,1,t0046139,accepted
+57f6bffa-21bb-401f-9383-c49f5eeb5a47,species,Plantae,"",Tripidium arundinaceum,1,t0046139,not-accepted
 75d8c6bd-1065-4c72-9080-36cbc442d7a7,species,Plantae,"",Falcataria falcata,1,t0057366,accepted
 79072d89-a3f5-4452-873e-655e0a7c442b,infraspecies,Plantae,"",Pourthiaea beauverdiana notabilis,1,t0059095,accepted
 678bb3a7-9f42-42f6-881c-5e34bf5399ea,species,Plantae,"",Pourthiaea lucida,1,t0054953,not-accepted
 c168ebe4-8fc8-4994-8771-db160e52c715,species,Plantae,"",Pleroma semidecandrum,1,t0055615,accepted
 9b1e5c8c-be5f-4bce-ae02-8c5bde03eede,species,Plantae,"",Muehlenbeckia platyclada,1,t0074854,accepted
 0a70ae0b-3884-403d-82a9-116e774983ff,species,Plantae,"",Nubelaria arisanensis,1,t0055456,accepted
-c13e4165-ef6f-4e2e-8107-e6714b983ce1,species,Plantae,"",Leptopetalum strigulosum,1,t0099501,accepted
 b1b8101a-08a8-4043-8bda-e0f59410f20c,species,Plantae,"",Oldenlandia corymbosa,1,t0054621,accepted
-a2b8064f-92f2-4da5-843d-23598aa762de,species,Plantae,"",Oldenlandia paniculatum,1,t0046114,not-accepted
+a2b8064f-92f2-4da5-843d-23598aa762de,species,Plantae,"",Oldenlandia paniculatum,1,t0046113,not-accepted
 b9054224-071f-4b9d-b56b-601fb85847a1,species,Plantae,"",Aidia cochinchinensis,1,t0059166,not-accepted
 52ba56cb-5b7a-455b-b9d8-f83ba709a788,species,Plantae,"",Catunaregam spinosa,1,t0055029,not-accepted
 bc9d90f1-7b8a-44d7-908f-1e8625003797,species,Plantae,"",Tarennoidea wallichii,1,t0055030,not-accepted
@@ -5630,9 +5635,10 @@ fbe9b84b-7461-493c-9d2d-e7520ec78cde,species,Plantae,"",Heptapleurum heptaphyllu
 04f1e4cc-ef72-4b95-b8d1-44c9197156dc,species,Plantae,"",Plerandra elegantissima,1,t0075405,accepted
 05da0801-4d7f-4b66-ae78-ee67894a5966,species,Plantae,"",Heptapleurum minutistellatum,1,t0074263,accepted
 63af2eb9-66f1-4a8d-8326-3ede91c64346,species,Plantae,"",Pourthiaea villosa,1,t0075478,accepted
-b830a4e3-225d-4222-b103-b0db715bb8e4,infraspecies,Plantae,"",Rhus chinensis roxburghii,1,t0086975,accepted
+b830a4e3-225d-4222-b103-b0db715bb8e4,infraspecies,Plantae,"",Rhus chinensis roxburghii,1,t0086975,not-accepted
+9cad3a4e-6e82-40b1-93b3-b8d6cbcc3fc9,infraspecies,Plantae,"",Leptopetalum coreanum coreanum,1,t0137354,accepted
 7ed58c2a-6325-4dcb-83ca-73b0154ea5c2,species,Plantae,"",Pourthiaea beauverdiana,1,t0059094,not-accepted
-13f57967-b760-484a-aee8-8d4f3001d720,species,Plantae,"",Leptopetalum racemosum,1,t0105391,accepted
+13f57967-b760-484a-aee8-8d4f3001d720,species,Plantae,"",Leptopetalum racemosum,1,t0046113,not-accepted
 53e5ede4-3036-4115-b331-4d8250f4a568,species,Plantae,"",Polytrias indica,1,t0054091,accepted
 3f0694a3-283b-4716-a796-4decc0563add,species,Plantae,"",Pseudechinolaena polystachya,1,t0059108,accepted
 9fee1d97-ba10-4791-9b6d-7ffc89f439b3,species,Plantae,"",Steinchisma laxum,1,t0102325,accepted

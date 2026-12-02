@@ -119,6 +119,10 @@ t0136551,Subspecies,t0055371,Smilax menispermoidea subsp. randaiensis,"",TRUE,""
 t0028581,Subspecies,t0056757,Ypthima esakii wangi,native,TRUE,"","","","",t0056757,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0028581
 t0056757,Species,t0018292,Ypthima esakii,native,TRUE,"",NLC,"","",t0056757,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0056757
 t0101004,Subspecies,t0056757,Ypthima esakii esakii,native,TRUE,"",NLC,"","",t0056757,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0101004
+t0058769,Species,t0023444,Chamaecrista nictitans,naturalized,TRUE,"",,LC,"",t0058769,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0058769
+t0137358,Subspecies,t0058769,Chamaecrista nictitans subsp. patellaria,"",TRUE,"","","","",t0058769,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0137358
+t0058769,Species,t0023444,Chamaecrista nictitans,naturalized,TRUE,"",,LC,"",t0058769,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0058769
+t0137358,Subspecies,t0058769,Chamaecrista nictitans subsp. patellaria,"",TRUE,"","","","",t0058769,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0137358
 t0060935,Species,t0023161,Amphicarpaea bracteata,native,TRUE,"",NLC,"","",t0060935,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0060935
 t0103605,Subspecies,t0060935,Amphicarpaea bracteata subsp. edgeworthii,"",TRUE,"","","","",t0060935,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0103605
 t0057745,Subspecies,t0061031,Arenaria interpres interpres,native,TRUE,"",NNT,"","",t0061031,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0057745
@@ -186,6 +190,8 @@ t0085999,Subspecies,t0074985,Oenanthe deserti oreophila,native,TRUE,"","","","",
 t0103447,Subspecies,t0074985,Oenanthe deserti atrogularis,native,TRUE,"","","","",t0074985,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0103447
 t0074986,Species,t0013361,Oenanthe oenanthe,native,TRUE,"","",LC,"",t0074986,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0074986
 t0086000,Subspecies,t0074986,Oenanthe oenanthe oenanthe,native,TRUE,"","","","",t0074986,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0086000
+t0075037,Species,t0024433,Oxalis acetosella,"",TRUE,"",NLC,"","",t0075037,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0075037
+t0138486,Subspecies,t0075037,Oxalis acetosella subsp. japonica,"",TRUE,"","","","",t0075037,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0138486
 t0059086,Subspecies,t0075451,Pomatocalpa undulatum subsp. acuminatum,native,TRUE,"",NNT,"","",t0075451,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0059086
 t0075451,Species,t0024596,Pomatocalpa undulatum,"",TRUE,"","","","",t0075451,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0075451
 t0075485,Species,t0015272,Prunella collaris,native,TRUE,III,NVU,LC,輕度,t0075485,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0075485
@@ -228,7 +234,7 @@ t0027176,Subspecies,t0095945,Ixias pyrene insignis,native,TRUE,"",NNT,"","",t009
 t0027177,Subspecies,t0095945,Ixias pyrene pyrene,native,TRUE,"","","","",t0095945,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0027177
 t0095945,Species,t0021246,Ixias pyrene,native,TRUE,"",NNT,"","",t0095945,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0095945
 t0085787,Subspecies,t0095946,Botaurus flavicollis flavicollis,native,TRUE,"","","","",t0095946,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0085787
-t0095946,Species,t0010980,Botaurus flavicollis,native,TRUE,"","",LC,"",t0095946,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0095946
+t0095946,Species,t0021247,Ixobrychus flavicollis,native,TRUE,"","",LC,"",t0095946,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0095946
 t0027185,Subspecies,t0095948,Jamides bochus plato,native,TRUE,"","","","",t0095948,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0027185
 t0084554,Subspecies,t0095948,Jamides bochus herodicus,native,TRUE,"","","","",t0095948,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0084554
 t0084833,Subspecies,t0095948,Jamides bochus formosanus,native,TRUE,"",NLC,"","",t0095948,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0084833
@@ -690,10 +696,10 @@ t0085391,Subspecies,t0097522,Carpodacus roseus roseus,native,TRUE,"","","","",t0
 t0097522,Species,t0011421,Carpodacus roseus,native,TRUE,"","",LC,"",t0097522,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0097522
 t0085399,Subspecies,t0097560,Cecropis daurica japonica,native,TRUE,"","","","",t0097560,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0085399
 t0085400,Subspecies,t0097560,Cecropis daurica striolata,native,TRUE,"",NLC,"","",t0097560,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0085400
-t0097560,Species,t0020758,Hirundo daurica,native,TRUE,"","",LC,"",t0097560,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0097560
+t0097560,Species,t0011500,Cecropis daurica,native,TRUE,"","",LC,"",t0097560,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0097560
 t0085399,Subspecies,t0097560,Cecropis daurica japonica,native,TRUE,"","","","",t0097560,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0085399
 t0085400,Subspecies,t0097560,Cecropis daurica striolata,native,TRUE,"",NLC,"","",t0097560,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0085400
-t0097560,Species,t0020758,Hirundo daurica,native,TRUE,"","",LC,"",t0097560,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0097560
+t0097560,Species,t0011500,Cecropis daurica,native,TRUE,"","",LC,"",t0097560,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0097560
 t0030221,Subspecies,t0097580,Centropus bengalensis lignator,native,TRUE,"",NLC,"","",t0097580,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0030221
 t0097580,Species,t0011534,Centropus bengalensis,native,TRUE,"",NLC,LC,"",t0097580,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0097580
 t0085407,Subspecies,t0097581,Centropus sinensis sinensis,native,TRUE,"",NLC,"","",t0097581,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0085407
@@ -925,8 +931,6 @@ t0098308,Species,t0013865,Papilio protenor,native,TRUE,"",NLC,"","",t0098308,國
 t0084948,Subspecies,t0098327,Parantica aglea maghaba,native,TRUE,"",NLC,"","",t0098327,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0084948
 t0098327,Species,t0014062,Parantica aglea,native,TRUE,"",NLC,"","",t0098327,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0098327
 t0098328,Subspecies,t0098327,Parantica aglea melanoides,native,TRUE,"","","","",t0098327,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0098328
-t0031646,Subspecies,t0098358,Parus cinereus commixtus,native,TRUE,"","",LC,"",t0098358,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0031646
-t0098358,Species,t0014236,Parus cinereus,native,TRUE,"","","","",t0098358,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0098358
 t0031647,Subspecies,t0098360,Parus monticolus insperatus,native,TRUE,III,NLC,"","",t0098360,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0031647
 t0098360,Species,t0014236,Parus monticolus,native,TRUE,III,NLC,LC,輕度,t0098360,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0098360
 t0086073,Subspecies,t0098363,Passer domesticus domesticus,invasive,TRUE,"","","","",t0098363,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0086073
@@ -1304,7 +1308,7 @@ t0100771,Species,t0002688,Cornus kousa,native,TRUE,"","",LC,"",t0100771,國內�
 t0085095,Subspecies,t0100771,Cornus kousa subsp. chinensis,native,TRUE,"",DD,"","",t0100771,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0085095
 t0100771,Species,t0002688,Cornus kousa,native,TRUE,"","",LC,"",t0100771,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0100771
 t0053153,Subspecies,t0100779,Crateva adansonii subsp. formosensis,native,TRUE,"",NLC,"","",t0100779,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0053153
-t0100779,Species,t0136762,Crateva adansonii,native,TRUE,"",NLC,LC,"",t0100779,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0100779
+t0100779,Species,t0023573,Crateva adansonii,native,TRUE,"",NLC,LC,"",t0100779,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0100779
 t0054871,Subspecies,t0100856,Platanthera mandarinorum subsp. pachyglossa,native,TRUE,"",NLC,"","",t0100856,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0054871
 t0100856,Species,t0024557,Platanthera mandarinorum,"",TRUE,"","","","",t0100856,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0100856
 t0059119,Subspecies,t0100907,Pteridium aquilinum subsp. japonicum,native,TRUE,"",NLC,LC,"",t0100907,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0059119
@@ -1327,8 +1331,8 @@ t0103645,Species,t0013865,Papilio polytes,native,TRUE,"",NLC,"","",t0103645,國�
 t0085033,Subspecies,t0103646,Tirumala limniace limniace,native,TRUE,"",NLC,"","",t0103646,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0085033
 t0085034,Subspecies,t0103646,Tirumala limniace orestilla,native,TRUE,"","","","",t0103646,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0085034
 t0103646,Species,t0017532,Tirumala limniace,native,TRUE,"",NLC,"","",t0103646,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0103646
-t0100680,Subspecies,t0104442,Passiflora suberosa subsp. litoralis,naturalized,TRUE,"",,"","",t0104442,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0100680
-t0104442,Species,t0024471,Passiflora suberosa,naturalized,TRUE,"",,LC,"",t0104442,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0104442
+t0100680,Subspecies,t0104442,Passiflora suberosa subsp. litoralis,naturalized,TRUE,"",,LC,"",t0104442,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0100680
+t0104442,Species,t0024471,Passiflora suberosa,naturalized,TRUE,"",,"","",t0104442,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0104442
 t0055303,Subspecies,t0105567,Sedum japonicum subsp. oryzifolium,native,TRUE,"",NNT,"","",t0105567,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0055303
 t0105567,Species,t0024804,Sedum japonicum,native,TRUE,"","","","",t0105567,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0105567
 t0058911,Subspecies,t0107533,Cyperus sesquiflorus subsp. cylindricus,native,TRUE,"",NLC,"","",t0107533,國內紅皮書不同,redlist,https://taicol.tw/zh-hant/taxon/t0058911
@@ -1352,6 +1356,8 @@ t0123614,Species,t0123615,Crocuta crocuta,"",TRUE,"","",LC,"",t0123614,IUCN紅�
 t0125186,Species,t0125144,Elaphurus davidianus,"",TRUE,"","",EW,"",t0125186,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0125186
 t0125187,Subspecies,t0125186,Elaphurus davidianus predavidianus,"",TRUE,"","","","",t0125186,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0125187
 t0125190,Subspecies,t0125186,Elaphurus davidianus menziesianus,"",TRUE,"","","","",t0125186,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0125190
+t0136155,Species,t0025950,Wrightia pubescens,"",TRUE,"","",LC,"",t0136155,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0136155
+t0138489,Subspecies,t0136155,Wrightia pubescens subsp. laniti,naturalized,TRUE,"","","","",t0136155,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0138489
 t0085392,Subspecies,t0136250,Carpodacus vinaceus vinaceus,native,TRUE,"","","","",t0136250,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0085392
 t0136250,Species,t0011421,Carpodacus vinaceus,"",TRUE,"","",LC,"",t0136250,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0136250
 t0136255,Species,t0123518,Gygis candida,native,TRUE,"","",LC,"",t0136255,IUCN紅皮書不同,iucn,https://taicol.tw/zh-hant/taxon/t0136255

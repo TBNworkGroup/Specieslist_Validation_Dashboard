@@ -21,6 +21,7 @@ t0040292,Subspecies,Asplenium scolopendrium subsp. japonicum,錯誤符號與括�
 t0040478,Subspecies,Bryum blandum subsp. handelii,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0040478
 t0040514,Subspecies,Bulbostylis barbata subsp. pulchella,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0040514
 t0040516,Subspecies,Bulbostylis densa subsp. afromontana,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0040516
+t0044732,Subspecies,Usnea cornuta subsp. cornuta,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0044732
 t0046123,Subspecies,Helwingia japonica subsp. taiwaniana,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0046123
 t0052534,Subspecies,Adenophora morrisonensis subsp. uehatae,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0052534
 t0052785,Subspecies,Calogyne pilosa subsp. chinensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0052785
@@ -172,8 +173,9 @@ t0101126,Subspecies,Oxalis griffithii subsp. formosana,錯誤符號與括號前�
 t0101127,Subspecies,Parietaria lusitanica subsp. chersonensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0101127
 t0101196,Subspecies,Crepidomanes minutum subsp. minutum,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0101196
 t0102094,Subspecies,Cyperus malaccensis subsp. malaccensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102094
-t0102096,Subspecies,Grona heterocarpa subsp. heterocarpa,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102096
+t0102096,Subspecies,Grona heterocarpos subsp. heterocarpos,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102096
 t0102103,Subspecies,Hylodesmum podocarpum subsp. podocarpum,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102103
+t0102132,Subspecies,Sida rhombifolia subsp. rhombifolia,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102132
 t0102192,Subspecies,Pteris cretica subsp. cretica,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102192
 t0102665,Subspecies,Entada phaseoloides subsp. phaseoloides,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0102665
 t0103196,Subspecies,Wisteria frutescens subsp. macrostachya,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0103196
@@ -423,3 +425,33 @@ t0136892,Subspecies,Streptococcus mitis subsp. hohhotensis,錯誤符號與括號
 t0137056,Subspecies,Odontochilus brevistylis subsp. candidus,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137056
 t0137088,Genus,× Papilisia,高階層欄位出現多詞格式,https://taicol.tw/zh-hant/taxon/t0137088
 t0137088,Genus,× Papilisia,大小寫錯誤,https://taicol.tw/zh-hant/taxon/t0137088
+t0137299,Subspecies,Nuphar pumila subsp. pumila,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137299
+t0137318,Subspecies,Jubula hutchinsiae subsp. javanica,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137318
+t0137358,Subspecies,Chamaecrista nictitans subsp. patellaria,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137358
+t0137401,Subspecies,Pogonatum cirratum subsp. cirratum,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137401
+t0137522,Subspecies,Marchantia polymorpha subsp. polymorpha,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137522
+t0137523,Subspecies,Marchantia polymorpha subsp. ruderalis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137523
+t0137526,Subspecies,Marchantia papillata subsp. grossibarba,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137526
+t0137527,Subspecies,Marchantia emarginata subsp. cuneiloba,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137527
+t0137550,Subspecies,Nuphar pumila subsp. oguraensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137550
+t0137551,Subspecies,Nuphar pumila subsp. sinensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137551
+t0137558,Subspecies,Nuphar advena subsp. advena,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137558
+t0137559,Subspecies,Nuphar advena subsp. ozarkana,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137559
+t0137560,Subspecies,Nuphar advena subsp. orbiculata,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137560
+t0137561,Subspecies,Nuphar advena subsp. ulvacea,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137561
+t0137789,Subspecies,Phanera bracteata subsp. bracteata,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137789
+t0137790,Subspecies,Phanera bracteata subsp. astylosa,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137790
+t0137798,Subspecies,Phanera coccinea subsp. coccinea,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137798
+t0137799,Subspecies,Phanera coccinea subsp. tonkinensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137799
+t0137837,Subspecies,Phanera integrifolia subsp. integrifolia,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137837
+t0137838,Subspecies,Phanera integrifolia subsp. cumingiana,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137838
+t0137874,Subspecies,Phanera ornata subsp. ornata,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137874
+t0137879,Subspecies,Phanera ornata subsp. mizoramensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0137879
+t0138048,Subspecies,Collema idzuense subsp. raishanum,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138048
+t0138067,Subspecies,Usnea cornuta subsp. brasiliensis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138067
+t0138340,Subspecies,Megalospora atrorubicans subsp. atrorubicans,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138340
+t0138486,Subspecies,Oxalis acetosella subsp. japonica,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138486
+t0138489,Subspecies,Wrightia pubescens subsp. laniti,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138489
+t0138510,Subspecies,Senegalia pennata subsp. insuavis,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138510
+t0138542,Subspecies,Senegalia brevispica subsp. brevispica,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138542
+t0138550,Subspecies,Vachellia nilotica subsp. indica,錯誤符號與括號前後空格,https://taicol.tw/zh-hant/taxon/t0138550

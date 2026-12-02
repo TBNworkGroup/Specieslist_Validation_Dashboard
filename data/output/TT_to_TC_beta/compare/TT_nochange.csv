@@ -88,7 +88,7 @@ ac0682fe-d65b-4d56-a1bc-2e53cba7b05b,order,Animalia,t0001673,Amblypygi,accepted,
 86247dac-5ffa-4730-a6c5-9ab3eeedfdd8,order,Animalia,t0002107,Pseudoscorpiones,accepted,TRUE
 d99fdca4-0099-45c8-9500-c8d27560bd1d,order,Animalia,t0002029,Opiliones,accepted,TRUE
 5f5ed2e8-e428-40b6-962a-19d1f99aef5f,order,Animalia,t0002139,Scorpiones,accepted,TRUE
-42261f58-ff9d-458c-abfd-af5580fa82b0,order,Animalia,t0002232,Uropygi,accepted,TRUE
+42261f58-ff9d-458c-abfd-af5580fa82b0,order,Animalia,t0002232,Uropygi,accepted,FALSE
 2ccb3357-f376-4593-9e66-5b7e740bdc66,order,Animalia,t0002083,Podocopida,accepted,TRUE
 f2a5ddc6-af8d-4747-92e7-2249a2e4fa1e,order,Animalia,t0001891,Halocyprida,accepted,TRUE
 ef7d4f7b-6b45-443f-82ca-7c77d0893bf6,order,Animalia,t0001999,Myodocopida,accepted,TRUE
@@ -1437,7 +1437,7 @@ dfcafd2c-6431-46cc-a6c9-3ea4930d513b,family,Animalia,t0004901,Triviidae,accepted
 d7e38f0e-dda8-438f-a392-61a6c02db5f8,family,Animalia,t0004964,Vitrinellidae,accepted,TRUE
 cf75db06-165c-42e7-8e2f-78278d798bd8,family,Animalia,t0004532,Pupinidae,accepted,TRUE
 5d47672b-8453-46d1-85d9-32dd7c964212,family,Animalia,t0004857,Tornidae,accepted,TRUE
-743c862a-6062-4e05-8f9c-44197f6b92fd,family,Animalia,t0004419,Pleuroceridae,accepted,TRUE
+743c862a-6062-4e05-8f9c-44197f6b92fd,family,Animalia,t0004419,Pleuroceridae,accepted,FALSE
 6fd147cc-c624-4ac5-b931-3c1dba04cd7a,family,Animalia,t0004674,Siliquariidae,accepted,TRUE
 eee6e6f7-3365-437d-a993-93ccf2f1e824,family,Animalia,t0004841,Thycidae,accepted,TRUE
 37c885c7-db22-4375-81f4-233b0699fe5f,family,Animalia,t0004910,Truncatellidae,accepted,TRUE
@@ -3426,9 +3426,9 @@ cf0abf0b-9c09-4f97-8e5b-e2adc0c5227b,genus,Animalia,t0104595,Thranita,accepted,T
 e49ac4f2-04a7-4588-897b-6f3a860d45a5,subfamily,Animalia,t0136425,Goneplacinae,accepted,FALSE
 b7a5cf17-7a89-4690-9977-a4d9a27d2119,subfamily,Animalia,t0136453,Caphyrinae,accepted,FALSE
 8db66a39-b40b-47b4-a2a9-a943b3449452,subfamily,Animalia,t0136454,Carupinae,accepted,FALSE
-a2c63c38-849f-4a43-be20-bf0010ab6bd9,subfamily,Animalia,t0136455,Lupocyclinae,accepted,FALSE
+a2c63c38-849f-4a43-be20-bf0010ab6bd9,subfamily,Animalia,t0136455,Lupocyclinae,accepted,TRUE
 7659e5c8-1a6c-45a8-96f3-0eccc0b69e1f,subfamily,Animalia,t0136456,Podophthalminae,accepted,FALSE
-da9c4cf6-4bc1-4235-a16c-651f31bed7ec,subfamily,Animalia,t0136457,Portuninae,accepted,FALSE
+da9c4cf6-4bc1-4235-a16c-651f31bed7ec,subfamily,Animalia,t0136457,Portuninae,accepted,TRUE
 65951e5d-60dd-40c7-8677-91d85e89e43b,subfamily,Animalia,t0136458,Thalamitinae,accepted,FALSE
 53db05d3-0c7c-4aa3-b8ee-957301e18d24,subfamily,Animalia,t0136480,Ilyograpsinae,accepted,FALSE
 a750f834-ee10-4c48-b9a0-0d5708e143f5,subfamily,Animalia,t0136481,Macrophthalminae,accepted,FALSE
@@ -3803,9 +3803,9 @@ c64162cc-0edc-4c7d-9352-fa626df50b01,genus,Animalia,t0020781,Holocolax,accepted,
 25be3193-09a1-422c-90a2-e91437a82f92,genus,Animalia,t0012767,Naricolax,accepted,TRUE
 4954a5fa-0b73-45ff-94b8-fba4779a6d70,genus,Animalia,t0013200,Nothobomolochus,accepted,TRUE
 f92439fa-04c4-4e32-b94e-05aad8eab34e,genus,Animalia,t0017955,Unicolax,accepted,TRUE
-6840e785-9073-465b-9ad3-d6b7c205df4b,genus,Animalia,t0018679,Diergasilus,accepted,TRUE
+6840e785-9073-465b-9ad3-d6b7c205df4b,genus,Animalia,t0018679,Diergasilus,accepted,FALSE
 9d5c4f56-40a6-40cc-b388-84cddf9edf73,genus,Animalia,t0019383,Ergasilus,accepted,TRUE
-b3acf0a6-fbd4-45ea-8228-2baac032a7d8,genus,Animalia,t0020462,Hastatus,accepted,TRUE
+b3acf0a6-fbd4-45ea-8228-2baac032a7d8,genus,Animalia,t0020462,Hastatus,accepted,FALSE
 364ffdfb-a689-4537-b0a4-7e8d387828f7,genus,Animalia,t0021876,Lipochrus,accepted,TRUE
 0ad12418-5ab5-4b1d-a874-448d3b907ff3,genus,Animalia,t0013601,Orstomella,accepted,TRUE
 de817ede-d881-4148-a00c-7e13b2eba030,genus,Animalia,t0018171,Xarifia,accepted,TRUE
@@ -4019,7 +4019,7 @@ ae13b8f0-a590-4367-9e8e-5331cd93f6f1,genus,Animalia,t0019652,Euryphorus,accepted
 1dc2c780-7bbd-4826-86b2-b2da699775ae,genus,Animalia,t0022613,Metacaligus,accepted,TRUE
 05fe3bfc-1acf-406b-8e9a-944494e144e6,genus,Animalia,t0014079,Parapetalus,accepted,TRUE
 4b97a6be-6d5a-46ac-b0a4-4d29bb263252,genus,Animalia,t0015326,Pseudanuretes,accepted,TRUE
-1a09abfc-2003-426c-ba46-231e8a48caa7,genus,Animalia,t0015361,Pseudocaligus,accepted,TRUE
+1a09abfc-2003-426c-ba46-231e8a48caa7,genus,Animalia,t0015361,Pseudocaligus,accepted,FALSE
 15934069-ce10-4c8e-a07f-f691e921e8d1,genus,Animalia,t0017029,Synestius,accepted,TRUE
 028fd35b-ecb7-4201-9725-306c86a869ca,genus,Animalia,t0010462,Asterocheres,accepted,TRUE
 0f8cdd6b-ce70-4ba7-a2b6-2cb7949f8246,genus,Animalia,t0018542,Dermatomyzon,accepted,TRUE
@@ -4031,7 +4031,7 @@ ea85e051-d1f2-4b09-90c0-bbe60a45f6b3,genus,Animalia,t0019047,Echthrogaleus,accep
 178ad3d8-0e13-4a9f-90a6-f53ca1fcfe87,genus,Animalia,t0021735,Lernanthropinus,accepted,TRUE
 c785f585-06fe-4c94-90a0-e2381baf365b,genus,Animalia,t0021736,Lernanthropsis,accepted,TRUE
 ce26efc9-b218-42d2-8694-a688d8c56303,genus,Animalia,t0021737,Lernanthropus,accepted,TRUE
-f6fdda55-26b8-48ba-80fa-2f9ae1eff689,genus,Animalia,t0013188,Norion,accepted,TRUE
+f6fdda55-26b8-48ba-80fa-2f9ae1eff689,genus,Animalia,t0013188,Norion,accepted,FALSE
 90babe1f-ffcd-4316-aff0-295020afa404,genus,Animalia,t0016014,Sagum,accepted,TRUE
 1fb1cf93-e70e-4101-97e0-d7edfb7e6aad,genus,Animalia,t0013887,Parabrachiella,accepted,TRUE
 e9027699-23fc-4113-bf7a-b9f93a03356b,genus,Animalia,t0015746,Ratania,accepted,TRUE
@@ -5494,7 +5494,7 @@ c2ec92e4-d8cd-495e-9cf2-76d5588c78d9,genus,Animalia,t0013537,Opsariichthys,accep
 090af32b-da76-4a05-bd60-129d584cdbff,genus,Animalia,t0016673,Spinibarbus,accepted,TRUE
 6d77af03-1ff5-4b00-a439-b6a5964a6c37,genus,Animalia,t0016709,Squalidus,accepted,TRUE
 f1da3da1-f368-4836-979c-d38827badd17,genus,Animalia,t0017071,Systomus,accepted,TRUE
-391ffeb2-ef55-4ce9-a9e7-41d46ce25649,genus,Animalia,t0018299,Zacco,accepted,TRUE
+391ffeb2-ef55-4ce9-a9e7-41d46ce25649,genus,Animalia,t0018299,Zacco,accepted,FALSE
 9920791f-c723-44d1-a1c4-b8f3d68eabb5,genus,Animalia,t0012643,Cyprinus,accepted,TRUE
 1c4d714e-2acb-4285-ae91-9ec72eb81caa,genus,Animalia,t0026192,Paratanakia,accepted,TRUE
 8b4215c3-cb96-4a6c-ae0e-99b0accd8538,genus,Animalia,t0015860,Rhodeus,accepted,TRUE
@@ -5503,7 +5503,7 @@ f1da3da1-f368-4836-979c-d38827badd17,genus,Animalia,t0017071,Systomus,accepted,T
 32f395f6-c872-4ddd-b370-474693a4f901,subfamily,Animalia,t0123054,Torinae,accepted,FALSE
 5c85130f-bc5f-4d93-a65b-ec1d58bcda3c,subfamily,Animalia,t0123055,Smiliogastrinae,accepted,FALSE
 6c565b6c-d7bd-4c1d-a37b-0c60f0bfee98,subfamily,Animalia,t0123056,Cyprininae,accepted,FALSE
-c1346a51-8ee4-48ff-a3c5-544754e76054,subfamily,Animalia,t0123057,Acrossocheilinae,accepted,TRUE
+c1346a51-8ee4-48ff-a3c5-544754e76054,subfamily,Animalia,t0123057,Acrossocheilinae,accepted,FALSE
 909f5f05-6074-4853-ba54-5c48809adf08,subfamily,Animalia,t0123058,Barbinae,accepted,FALSE
 0d2860f3-12e1-4b1a-aa7e-ae424b1a3641,subfamily,Animalia,t0123059,Spinibarbinae,accepted,FALSE
 17c13fbf-c01d-4221-b771-6d2a71e175ba,subfamily,Animalia,t0123060,Schizothoracinae,accepted,FALSE
@@ -6309,7 +6309,7 @@ ffbfd34a-640d-485a-83d5-6da6cc031dad,genus,Animalia,t0136275,Pyrrhocorax,accepte
 87622eaf-9bfd-4ac1-a045-2f2d9561d411,genus,Animalia,t0125428,Sicalis,accepted,FALSE
 97a584e6-1689-45ee-a654-5dc2624f3143,genus,Animalia,t0136327,Stizoptera,accepted,TRUE
 ebece176-d0a9-4032-891e-1fc0062b0740,genus,Animalia,t0136273,Coloeus,accepted,TRUE
-0f6ecd6c-ee60-4ca1-a7d1-c238993f1c8c,genus,Animalia,t0103604,Paradoxornis,accepted,FALSE
+0f6ecd6c-ee60-4ca1-a7d1-c238993f1c8c,genus,Animalia,t0103604,Paradoxornis,accepted,TRUE
 1d2b97b7-5ca1-4df6-a45d-342cdffdc689,subfamily,Animalia,t0101692,Ploceinae,accepted,TRUE
 fa5a07ac-77c2-42df-bb3c-d6a8289481ea,subfamily,Animalia,t0101695,Thraupinae,accepted,TRUE
 fbed6ce4-dda4-4f60-b57f-9c71d11c408e,genus,Animalia,t0013668,Otocichla,accepted,FALSE
@@ -6323,12 +6323,12 @@ cf464632-6bcf-4969-94e9-a62e57b07884,genus,Animalia,t0092013,Tribura,accepted,FA
 90e14ace-503e-4141-84ce-f5a9be8d7510,genus,Animalia,t0093285,Petrocincla,accepted,FALSE
 d8e58cb2-45eb-45ae-ba81-b683974129fe,genus,Animalia,t0093315,Phoenicura,accepted,FALSE
 da145ab2-ea5d-434c-a369-0afefd8f04ab,genus,Animalia,t0093747,Stachyris,accepted,FALSE
-14d5b1d5-73c4-4b82-9727-25a411ef86dc,genus,Animalia,t0094098,Cettia,accepted,FALSE
+14d5b1d5-73c4-4b82-9727-25a411ef86dc,genus,Animalia,t0094098,Cettia,accepted,TRUE
 7dc5d880-7513-4bf9-b83a-cebd7e2a8ef9,genus,Animalia,t0094892,Abrornis,accepted,FALSE
 d9327dcb-7cc7-4d12-8d62-763a8e38ee04,genus,Animalia,t0094900,Acanthopneuste,accepted,FALSE
 d331b348-5336-450e-bd02-20af3abdd775,genus,Animalia,t0095180,Bhuchanga,accepted,FALSE
-aee0d566-a5b9-461c-a944-1785d0378bbf,genus,Animalia,t0103603,Ixos,accepted,FALSE
-e78b1ace-bfc0-4854-a6ea-e0afe11e9e47,genus,Animalia,t0103607,Cinclidium,accepted,FALSE
+aee0d566-a5b9-461c-a944-1785d0378bbf,genus,Animalia,t0103603,Ixos,accepted,TRUE
+e78b1ace-bfc0-4854-a6ea-e0afe11e9e47,genus,Animalia,t0103607,Cinclidium,accepted,TRUE
 53f8c0ff-4182-4af5-89b5-e55ff1cebf7d,genus,Animalia,t0103670,Rhyacornis,accepted,FALSE
 7b5fc5b3-5453-4650-b8fd-159c9cf876d4,genus,Animalia,t0105488,Bradypterus,accepted,FALSE
 3aaa28c2-c82a-44aa-9efb-2dd7461dd242,genus,Animalia,t0107257,Gubernatrix,accepted,FALSE
@@ -6343,7 +6343,7 @@ f76b7c8b-8f9f-4e8a-b8f3-2be99beeca2a,genus,Animalia,t0131200,Leonardina,accepted
 7bc11803-3e80-44b1-b073-fb2c9e3fb6a6,genus,Animalia,t0131681,Macronus,accepted,FALSE
 ba7b5118-5e36-4c5f-acdc-d72521501fbb,genus,Animalia,t0131833,Megalurus,accepted,FALSE
 a47ee9da-1a94-4951-b7fb-38839a310e3e,genus,Animalia,t0131998,Micromacronus,accepted,FALSE
-3a92f8a1-899a-4a12-9d1c-186290079c3e,genus,Animalia,t0134075,Rhinomyias,accepted,FALSE
+3a92f8a1-899a-4a12-9d1c-186290079c3e,genus,Animalia,t0134075,Rhinomyias,accepted,TRUE
 46d26acd-1446-4a1c-b1f4-bb5a3c9bfe2e,genus,Animalia,t0134219,Robsonius,accepted,FALSE
 33aa1274-b86b-4da2-9b89-d4693a88aa85,genus,Animalia,t0135939,Vauriella,accepted,FALSE
 2ed64c4d-6b44-48c7-8904-5b5ca32141bd,genus,Animalia,t0017325,Terpsiphone,accepted,TRUE
@@ -6495,7 +6495,7 @@ ceab0712-faab-4217-a7e6-60023128ea7f,subfamily,Animalia,t0101661,Anserinae,accep
 a7dda992-af9c-4a93-ab1f-28a9950d1846,subfamily,Animalia,t0101663,Anatinae,accepted,TRUE
 988a5d3a-fbbf-4898-b0a2-9703490c6956,subfamily,Animalia,t0101669,Gruinae,accepted,TRUE
 ce45322b-cc3d-4dd0-b042-b159b3a08c96,subfamily,Animalia,t0101687,Arinae,accepted,TRUE
-379ae341-455d-4994-8051-728239a0bccf,genus,Animalia,t0013285,Oceanodroma,accepted,FALSE
+379ae341-455d-4994-8051-728239a0bccf,genus,Animalia,t0013285,Oceanodroma,accepted,TRUE
 50e5e52f-1dff-4f2e-96c0-7f8d2babd8fb,genus,Animalia,t0093120,Oestrelata,accepted,FALSE
 e12f31db-a336-4357-9d69-8205ded3241e,genus,Animalia,t0093155,Oreoperdix,accepted,FALSE
 49b80ba2-767e-4031-a343-6f80e2ebb171,genus,Animalia,t0093446,Procellaria,accepted,FALSE
@@ -6515,7 +6515,7 @@ fc4ee33b-0e72-4b15-9d6e-3c82b5fe4ead,genus,Animalia,t0107240,Argusianus,accepted
 878f3109-88cc-4e85-a545-2b0ab7c9646c,genus,Animalia,t0107246,Rheinardia,accepted,FALSE
 19478869-3371-4a36-955d-be95cc3960ea,genus,Animalia,t0107247,Tetraogallus,accepted,FALSE
 f822b5f2-1f67-49db-93a9-7d8ccf57e66c,genus,Animalia,t0107248,Tragopan,accepted,FALSE
-cc51f909-e84d-4772-a3d0-871317227404,genus,Animalia,t0107252,Gallirallus,accepted,FALSE
+cc51f909-e84d-4772-a3d0-871317227404,genus,Animalia,t0107252,Gallirallus,accepted,TRUE
 07123626-aa15-4ce9-b7e2-85eb95fd549f,genus,Animalia,t0107267,Calyptorhynchus,accepted,FALSE
 7b61fb23-da80-46f9-a545-206ff6c5a7af,genus,Animalia,t0107268,Probosciger,accepted,FALSE
 43ab70ec-f1cd-48cc-aaae-08eff9513afc,genus,Animalia,t0107271,Alisterus,accepted,FALSE
@@ -6550,7 +6550,7 @@ a12e4772-c488-4f85-b91d-f2a26dd55ab6,genus,Animalia,t0136270,Melanitta,accepted,
 b1d1bc26-81b4-4056-b67f-2420f3e495ca,genus,Animalia,t0021247,Ixobrychus,accepted,TRUE
 c274c410-f693-47d7-834a-2f53f4e497f5,genus,Animalia,t0010297,Ardea,accepted,TRUE
 98604e49-8e03-4630-89ee-899c05547243,genus,Animalia,t0010980,Botaurus,accepted,TRUE
-b09fa9ac-0f39-49ff-ad28-51962e1b6a91,genus,Animalia,t0011095,Bubulcus,accepted,FALSE
+b09fa9ac-0f39-49ff-ad28-51962e1b6a91,genus,Animalia,t0011095,Bubulcus,accepted,TRUE
 b31b386a-9e2c-4218-ac6f-3c9cde239f54,genus,Animalia,t0011134,Butorides,accepted,TRUE
 1c6a2d6c-c1c5-4c03-bcdd-3417ab3337a1,genus,Animalia,t0013268,Nycticorax,accepted,TRUE
 49540dd0-359c-4f2d-bf2b-b46188c0a882,genus,Animalia,t0013137,Nipponia,accepted,TRUE
@@ -8399,7 +8399,6 @@ f5fbf63c-ffb8-4eaf-a2ea-88a41e9d6dd8,genus,Animalia,t0014746,Pisanianura,accepte
 9a574073-e5b8-41a5-a298-9aad74e7bc87,genus,Animalia,t0015460,Pseudopomatias,accepted,TRUE
 d77cf007-529f-48c1-9c27-8edb6d6e50bc,genus,Animalia,t0015626,Pupinella,accepted,TRUE
 9af6f353-2588-46d2-8409-ba4e7dbb466e,genus,Animalia,t0015647,Pygmaerota,accepted,TRUE
-f5311511-861e-4123-a4c0-c630d3448cf9,genus,Animalia,t0016307,Semisulcospira,accepted,TRUE
 3d67a241-4532-492c-88f4-7fb84641126d,genus,Animalia,t0016414,Siliquaria,accepted,TRUE
 8eda550b-f7ac-4e59-b2e5-c383deaf6d0c,genus,Animalia,t0017472,Thyca,accepted,TRUE
 cb87f46e-1259-4c30-8c24-b0d7f4ec2180,genus,Animalia,t0017839,Truncatella,accepted,TRUE
@@ -24411,10 +24410,7 @@ d5d1966e-51b6-4454-837b-cc48b9682fc5,species,Animalia,t0048382,Unicolax ciliatus
 25a4bd5c-a33c-4677-8f12-9f70f63607c2,species,Animalia,t0048384,Unicolax longispinus,accepted,TRUE
 392b8331-7999-4f7a-a55a-5a42f3356519,species,Animalia,t0048386,Unicolax quadrispinulus,accepted,TRUE
 6464d405-1970-4271-ade4-4ab49f55547f,species,Animalia,t0048385,Unicolax mycterobius,accepted,TRUE
-8cfbe0a5-fafa-4a10-89b1-c0d37d9c773e,species,Animalia,t0061598,Diergasilus kasaharai,accepted,TRUE
-d28b6e0d-8eec-4fa9-8d2d-a5d980f3bf23,species,Animalia,t0063065,Ergasilus japonicus,accepted,TRUE
 6c66761d-4999-4a6e-bbb4-870f90e54198,species,Animalia,t0063066,Ergasilus lobus,accepted,TRUE
-a5999aae-d723-4b2a-b0fd-96fc8a90f56e,species,Animalia,t0065191,Hastatus faviae,accepted,TRUE
 fb5b7648-f96d-4180-86f5-8ad57e82bb2e,species,Animalia,t0067608,Lipochrus acroporinus,accepted,TRUE
 5693be50-1bea-4396-8614-49daffa138e7,species,Animalia,t0082477,Orstomella yaliuensis,accepted,TRUE
 95b6f990-8f13-44da-82ed-da51fa854a40,species,Animalia,t0048836,Xarifia umbonata,accepted,TRUE
@@ -25191,7 +25187,6 @@ aeda3bb7-d2ce-44e5-9fb1-f98c5d20e577,species,Animalia,t0069087,Metacaligus urugu
 2ac23009-cd78-4988-b115-1ba23616a00c,species,Animalia,t0083301,Parapetalus hirsutus,accepted,TRUE
 20417581-d281-4ab9-9967-f65e64b775f0,species,Animalia,t0083302,Parapetalus occidentalis,accepted,TRUE
 ce926bdc-1567-4932-a7b0-ab0eb7183579,species,Animalia,t0036943,Pseudanuretes papernai,accepted,TRUE
-78ce14b8-55da-4529-9bdd-52569c6da443,species,Animalia,t0036978,Pseudocaligus laminatus,accepted,TRUE
 c64af936-c8de-4fcb-8840-49fc2d72604c,species,Animalia,t0046481,Synestius caliginus,accepted,TRUE
 deba835e-7a3d-47b2-9a90-1e70cb496ad8,species,Animalia,t0072434,Asterocheres aesthetes,accepted,TRUE
 ae0eed21-5e55-469b-8e86-8cfaee52d812,species,Animalia,t0061391,Dermatomyzon nigripes,accepted,TRUE
@@ -25213,7 +25208,6 @@ b60c0767-9fc6-412c-8b9e-ca80ba85144a,species,Animalia,t0067294,Lernanthropus cor
 74974ab2-ce04-40b9-b9b8-7d43bd64f204,species,Animalia,t0067297,Lernanthropus otolithi,accepted,TRUE
 6351eda6-c47e-4116-84d6-a48485351864,species,Animalia,t0067298,Lernanthropus pomadasysis,accepted,TRUE
 556d7ddc-c4ea-45f6-b2ec-ed8ab60f287b,species,Animalia,t0067299,Lernanthropus pristipomoides,accepted,TRUE
-0ab50a2c-6523-49a4-9971-0a64b34acfbc,species,Animalia,t0081765,Norion priacanthi,accepted,TRUE
 d407e386-22a6-430c-be27-24c0545ab502,species,Animalia,t0038061,Sagum vespertilio,accepted,TRUE
 cc4aecfa-21ac-41ee-907a-59e863b0e176,species,Animalia,t0082982,Parabrachiella lata,accepted,TRUE
 3b20aae3-c70b-4bd0-9aba-9c6211836bfb,species,Animalia,t0037638,Ratania flava,accepted,TRUE
@@ -27958,7 +27952,6 @@ aca2e7c1-bda4-47fe-a7ec-a5fb4794fe4d,species,Animalia,t0027711,Macroramphosus sc
 c63ab103-d0fe-46d3-903e-75a43574eeb7,species,Animalia,t0032929,Solenostomus paradoxus,accepted,TRUE
 4d741193-b2ac-49db-8caf-d0f9c192bbd4,species,Animalia,t0056829,Acrossocheilus paradoxus,accepted,TRUE
 bdfc69be-68b1-439c-90d0-be3c949d0a4c,species,Animalia,t0056929,Aphyocypris kikuchii,accepted,TRUE
-93251335-396a-46d5-b77d-684148c7e14f,species,Animalia,t0049742,Aphyocypris amnis,accepted,TRUE
 be184a11-3fbf-4178-8943-61e477b730cd,species,Animalia,t0057022,Barbonymus gonionotus,accepted,TRUE
 3e294710-6b83-4afb-adc2-b246b5c3cf95,species,Animalia,t0030105,Candidia barbata,accepted,TRUE
 6ae00dd7-d923-4347-be30-111c2c0e5341,species,Animalia,t0050126,Candidia pingtungensis,accepted,TRUE
@@ -27983,9 +27976,9 @@ e49be715-553a-4e2c-844e-48337d474042,species,Animalia,t0027971,Metzia formosae,a
 c8304fea-af76-49ed-b001-f09a5b317b3a,species,Animalia,t0028146,Mylopharyngodon piceus,accepted,TRUE
 51576a14-8ee7-4b82-a0bf-5036a8906566,species,Animalia,t0031298,Onychostoma alticorpus,accepted,TRUE
 ff8ef66a-3a83-462d-b6e2-aff7060bc008,species,Animalia,t0052238,Opsariichthys pachycephalus,accepted,TRUE
-76dba766-cdf4-4fe4-ae98-f142e81d17a9,species,Animalia,t0031342,Opsariichthys evolans,accepted,TRUE
+76dba766-cdf4-4fe4-ae98-f142e81d17a9,species,Animalia,t0031342,Opsariichthys evolans,deleted,TRUE
 bff10cdb-c00b-4f4c-a0af-3f435cd114a6,species,Animalia,t0052237,Opsariichthys kaopingensis,accepted,TRUE
-ba1431a7-f754-4687-88fc-cbae0450977d,species,Animalia,t0052438,Pararasbora moltrechti,accepted,TRUE
+ba1431a7-f754-4687-88fc-cbae0450977d,species,Animalia,t0052438,Pararasbora moltrechti,deleted,TRUE
 f7cf30a7-ab44-495c-9f51-633334bda364,species,Animalia,t0032291,Pseudorasbora parva,accepted,TRUE
 d11b18eb-ae8f-460b-985b-ac9042602183,species,Animalia,t0032369,Puntius semifasciolatus,accepted,TRUE
 21f9db13-69e9-44be-8486-a3f3cf4f53f6,species,Animalia,t0056016,Puntius snyderi,accepted,TRUE
@@ -27995,7 +27988,6 @@ d11b18eb-ae8f-460b-985b-ac9042602183,species,Animalia,t0032369,Puntius semifasci
 96674ae7-a4d8-4688-a0bf-3e15d0fd2191,species,Animalia,t0033016,Squalidus banarescui,accepted,TRUE
 8fa68025-f048-4a84-8007-0af5d6c2a1d1,species,Animalia,t0033015,Squalidus argentatus,accepted,TRUE
 4bbc20b1-a938-401d-b9b0-8208bd903d6a,species,Animalia,t0033196,Systomus rubripinnis,accepted,TRUE
-55cdf982-b709-4e66-9821-17a218237b8e,species,Animalia,t0028585,Zacco platypus,accepted,TRUE
 a3d77668-4348-44f7-9443-abfb6a4eed7d,species,Animalia,t0097909,Cyprinus carpio,accepted,TRUE
 1179f87b-f544-4f13-af59-177af97205b2,species,Animalia,t0031600,Paratanakia himantegus,accepted,TRUE
 a7a666cc-45ea-49bb-b9a9-00b404cd125d,species,Animalia,t0098737,Rhodeus ocellatus,accepted,TRUE
@@ -28024,7 +28016,7 @@ cc2a88f6-28ce-43ea-8230-d4403462c47e,species,Animalia,t0057023,Barbonymus schwan
 c31735ef-67a2-4213-aa89-d0dea419f1e8,species,Animalia,t0104472,Distoechodon compressus,accepted,TRUE
 496c6041-b940-47ed-879c-5c3dc0a5aec1,species,Animalia,t0106211,Microphis retzii,accepted,TRUE
 82b1902f-32a5-4a04-9c9e-40b8c4e111c2,species,Animalia,t0097501,Carassius carassius,accepted,FALSE
-9f047b18-2044-4577-b24f-fcaedf5242da,species,Animalia,t0097735,Cobitis taenia,accepted,FALSE
+9f047b18-2044-4577-b24f-fcaedf5242da,species,Animalia,t0097735,Cobitis taenia,deleted,FALSE
 e270a500-b144-4d84-a752-4ba1cddf3ac9,species,Animalia,t0101559,Gobiobotia kolleri,accepted,TRUE
 17c2d210-0179-472a-b0fa-1ba28e7656fa,species,Animalia,t0101990,Distoechodon macrophthalmus,accepted,FALSE
 84d5b603-71b0-4b86-b774-3b1182fbad5c,species,Animalia,t0103688,Distoechodon multispinnis,accepted,FALSE
@@ -29517,7 +29509,6 @@ de2d691a-a5ca-499a-b245-dffabf0d568a,species,Animalia,t0136231,Zosterops nigroru
 67a2a21f-c7f5-438c-ad50-95ae5450f8c7,species,Animalia,t0100111,Artamus leucorynchus,accepted,TRUE
 1a1c4702-254f-4748-8156-efc40462dde1,species,Animalia,t0097435,Calcarius lapponicus,accepted,TRUE
 a75b1afa-cd99-4cea-87ed-b125cb3b877b,species,Animalia,t0098528,Plectrophenax nivalis,accepted,TRUE
-f5835b55-0f3e-4097-ac11-b26e0f14c92b,species,Animalia,t0097560,Hirundo daurica,accepted,TRUE
 3acac136-4af6-413c-a67b-839daf8c80e6,species,Animalia,t0097561,Cecropis striolata,accepted,TRUE
 b571c798-4f62-4a80-aa8c-51d74351aa41,species,Animalia,t0097933,Delichon dasypus,accepted,TRUE
 35b69ca1-7be0-4544-9b6e-f907e7dea90e,species,Animalia,t0097934,Delichon urbicum,accepted,FALSE
@@ -29875,10 +29866,8 @@ f5dfc0e5-6e0e-49a6-8b5e-d1c17e8c246d,species,Animalia,t0028815,Egretta eulophote
 c1a6155d-afba-4016-81b8-f3e703a98c63,species,Animalia,t0096831,Egretta sacra,accepted,TRUE
 6dffa02d-95b8-4d06-b509-dda361173a01,species,Animalia,t0029387,Gorsachius goisagi,accepted,TRUE
 ccd07aad-ec68-4eed-bc63-7a7e474e9eb4,species,Animalia,t0064796,Gorsachius melanolophus,accepted,TRUE
-bb7055f0-26e8-4bf2-a460-c5ba0c77a44d,species,Animalia,t0027178,Botaurus eurhythmus,accepted,TRUE
 af9d43df-d0cf-4d00-ae49-a529c4015685,species,Animalia,t0066421,Ixobrychus sinensis,accepted,TRUE
 3bce5eee-bb42-4c24-927a-a8b6d1b9cd7e,species,Animalia,t0066420,Ixobrychus cinnamomeus,accepted,TRUE
-1ce5236b-1a4e-4fce-b589-ad8da1774a1a,species,Animalia,t0095946,Botaurus flavicollis,accepted,TRUE
 6b620e73-2555-4463-9a44-2a7e5484d819,species,Animalia,t0100093,Ardea alba,accepted,TRUE
 d377aa05-ca60-46a7-bd84-0133ec555d20,species,Animalia,t0100094,Ardea cinerea,accepted,TRUE
 f2032202-53e3-4c22-8032-1c21174b28da,species,Animalia,t0100095,Ardea purpurea,accepted,TRUE
@@ -34038,8 +34027,6 @@ cf7290b4-22ee-49c2-8660-15cb61d3129e,species,Animalia,t0037052,Pseudoliotia aste
 d186144f-c86e-4bee-bbd6-81ef78125561,species,Animalia,t0037113,Pseudopomatias eos,accepted,TRUE
 997ac5e1-b7ce-4a7f-8df0-f372834d45ce,species,Animalia,t0037419,Pupinella swinhoei,accepted,TRUE
 ee496fc6-c3c4-4844-bf8f-888d2fa04d88,species,Animalia,t0037461,Pygmaerota modesta,accepted,TRUE
-4ed87ef9-67af-4302-85c8-ee2d8f9b24be,species,Animalia,t0038743,Semisulcospira dicksoni,accepted,TRUE
-842e7a9f-ae14-4486-88d2-22b46e3f1f07,species,Animalia,t0032776,Semisulcospira libertina,accepted,TRUE
 6d0c74a0-e614-4014-ad65-c35cb61d7d5a,species,Animalia,t0038943,Siliquaria anguina,accepted,TRUE
 baabb4fb-88e9-43a8-8776-1f03fd2276cc,species,Animalia,t0038944,Siliquaria cumingi,accepted,TRUE
 d92f8108-fd06-47fc-9808-bb7d5f74932c,species,Animalia,t0038945,Siliquaria lactea,accepted,TRUE
@@ -53490,7 +53477,6 @@ ed768ee8-853b-4a5a-be39-3a218c669505,species,Animalia,t0078498,Cisaris niger,acc
 bce0d13b-9d55-42e2-aed3-e814c4a0fa76,species,Animalia,t0078747,Clistopyga latifrontalis,accepted,TRUE
 649f4cf0-1d7b-413f-bf21-3af0c4a99c0d,species,Animalia,t0078836,Cobunus filicornis,accepted,TRUE
 52d8d0af-9e50-46b7-b105-f7bfe4ea764c,species,Animalia,t0078860,Coccygomimus aethiops,accepted,TRUE
-7a19fbb8-7e1e-4979-9ee7-622eff9cf9fe,species,Animalia,t0078861,Coccygomimus alishanensis,accepted,TRUE
 687dbcd3-dea6-4266-9225-ce2739b8c239,species,Animalia,t0078862,Coccygomimus carinifrons,accepted,TRUE
 8c4d4e11-09fb-48f7-a4e6-dd2fec703e5d,species,Animalia,t0078863,Coccygomimus flavipalpis,accepted,TRUE
 f0d39fbc-de9c-42a4-bbab-60c19266c79c,species,Animalia,t0078864,Coccygomimus laothoe,accepted,TRUE
@@ -60995,15 +60981,14 @@ f3982a0e-dfdf-4061-bb9e-ff10e9945e63,species,Animalia,t0032816,Seulocia latirost
 bdf7dc20-9ef4-48d6-a3ad-77c428bede74,species,Animalia,t0028507,Vojmirophthalmus nacreus,accepted,TRUE
 551283c4-a0f7-4310-8ac6-ce1100f9b633,species,Animalia,t0080439,Monomia argentata,accepted,TRUE
 666ca377-f5c2-4770-8886-cfc77958f8b3,species,Animalia,t0027609,Lupocycloporus gracilimanus,accepted,TRUE
-8fd29762-b541-4456-84bc-09b92164d450,species,Animalia,t0028086,Monomia haanii,accepted,TRUE
-46bb9aa2-d08e-4d36-b0c2-283d9c88aeb7,species,Animalia,t0048927,Xiphonectes hastatoides,accepted,TRUE
 db6667fb-e3ca-4b3c-9117-8ed619db8ec1,species,Animalia,t0048928,Xiphonectes iranjae,accepted,TRUE
-f3cc74cb-029d-4832-aa07-e5e3e564abc7,species,Animalia,t0048930,Xiphonectes pulchricristatus,accepted,TRUE
 6b3d01e5-9fd6-4562-914f-af44cc097865,species,Animalia,t0069096,Metadromia wilsoni,accepted,TRUE
 251c881d-e493-4a53-bd6e-7e3b09754c34,species,Animalia,t0032514,Rhynchoplax hondai,accepted,TRUE
 ba7c9ec8-7d8e-42ba-b10e-f44539895947,species,Animalia,t0033073,Stimpsoplax setirostris,accepted,TRUE
 4eed9097-dde0-445b-b620-911437ffbcc0,species,Animalia,t0038333,Scammarctus batei,accepted,TRUE
 c9bb8b8e-9adf-4534-b547-6ff7d943144d,species,Animalia,t0037659,Remiarctus bertholdii,accepted,TRUE
+ab5d6a5a-37c3-459f-8295-7dbc3db08332,species,Animalia,t0083874,Petrarctus brevicornis,accepted,TRUE
+caa7e92b-e0c0-4487-a944-ce3acf4599f4,species,Animalia,t0083875,Petrarctus rugosus,accepted,TRUE
 c48d6d95-2ab4-41e0-96ed-59a7190aa221,species,Animalia,t0080565,Morinoia paludosus,accepted,TRUE
 a3a2be2a-1982-498b-9ad2-f227908d393c,species,Animalia,t0080563,Morinoia humicola,accepted,TRUE
 7d1160b8-2449-4b0e-85bc-cbfaa4e89723,species,Animalia,t0080564,Morinoia japonica,accepted,TRUE
@@ -61064,7 +61049,6 @@ a8c30196-c937-4c92-b956-2e2c291b90a0,species,Animalia,t0037488,Pyrhila carinata,
 487258be-4f6e-4e5f-9b03-c2f3d1ef0d70,species,Animalia,t0046057,Sesapa kishidai,accepted,TRUE
 d961d9b4-3e1e-4928-9d63-966113ec503e,species,Animalia,t0046056,Sesapa strandiana,accepted,TRUE
 88c9b493-1f2f-4e5d-a0f5-aa07b32b217d,species,Animalia,t0046058,Sesapa taiflamma,accepted,TRUE
-13bc977c-3808-4cac-aba6-7626f11834c7,species,Animalia,t0048929,Xiphonectes pseudohastatoides,accepted,TRUE
 66d3b8f6-4c81-49f3-8af9-3de29d0a63c1,species,Animalia,t0122555,Perisphaerus horaianus,accepted,TRUE
 41237232-803b-496d-8a79-190a474b9272,species,Animalia,t0047350,Thylacodes borshenglyuhrurngae,accepted,TRUE
 0aa5dc1d-3b78-4f91-b036-237fb825492a,species,Animalia,t0099193,Tornodoxa paraleptopalta,accepted,TRUE
@@ -61147,7 +61131,6 @@ cbd2d7e7-d44c-4ba1-805f-eb0f16441b4d,genus,Animalia,t0136320,Procyon,accepted,TR
 b8bf8509-0dc8-4042-a722-b0f0e44d9697,species,Animalia,t0136360,Procyon lotor,accepted,TRUE
 6522d339-ae75-4202-8bfa-a09b94dcd662,species,Animalia,t0029576,Helopsaltes pleskei,accepted,TRUE
 82d7176f-97e9-41bb-b8f6-54d0d06eb560,species,Animalia,t0029574,Helopsaltes amnicola,accepted,TRUE
-5bd8e15c-1d72-452b-8f46-93285cc45408,species,Animalia,t0029575,Helopsaltes fasciolatus,accepted,TRUE
 73d95a5d-eb55-45b1-b371-8cc9a0abf823,species,Animalia,t0096196,Helopsaltes certhiola,accepted,TRUE
 43b353db-13b1-4f14-b6a8-005a29be1789,species,Animalia,t0097239,Helopsaltes ochotensis,accepted,TRUE
 35c9b2f4-6b31-402f-bec6-c36c4f5ea1b0,species,Animalia,t0033018,Staphida torqueola,accepted,TRUE
@@ -61552,6 +61535,7 @@ dfc67de5-8c5c-4e92-9c7a-54553c3a5537,species,Animalia,t0083339,Parapontocaris le
 586aff73-9c95-4e22-9937-84732b793a0f,species,Animalia,t0030384,Planiliza affinis,accepted,TRUE
 0f414bf1-a87b-4978-b275-087749269cad,species,Animalia,t0031946,Planiliza alata,accepted,TRUE
 8f121c49-180a-45ba-8114-031297040757,species,Animalia,t0031947,Planiliza haematocheilus,accepted,TRUE
+c5fb5679-11b7-4b46-b2f9-2cc5703a100d,species,Animalia,t0031948,Planiliza macrolepis,accepted,TRUE
 73a065d7-74ac-4401-a4ff-95a856dcc2a7,species,Animalia,t0031949,Planiliza subviridis,accepted,TRUE
 da77f024-b60a-4537-afc5-d035b1f69805,species,Animalia,t0082888,Pandora carinata,accepted,TRUE
 751c859a-a141-4579-8133-f88c1210d5de,species,Animalia,t0032365,Ptychobela vexillium,accepted,TRUE
@@ -61609,7 +61593,7 @@ b7a88491-2745-464c-b0a5-4c8d9d32ca40,species,Animalia,t0098604,Propristocera oki
 9b8f8df4-a0d5-418b-9688-aa414a288c4d,species,Animalia,t0098605,Propristocera seediq,accepted,TRUE
 68daed56-4b73-4bb0-93c7-97c74b0f87c1,species,Animalia,t0098607,Prosoplus torosa,accepted,FALSE
 69061775-1247-4022-b687-dd7e5d2f4a60,species,Animalia,t0098731,Rhinomacquartia sturmioides,accepted,TRUE
-71e1bc8d-bd60-4a8d-802b-36cc7b3c6aec,species,Animalia,t0106804,Planiliza carinata,accepted,FALSE
+71e1bc8d-bd60-4a8d-802b-36cc7b3c6aec,species,Animalia,t0106804,Planiliza carinata,accepted,TRUE
 26c6c9c3-489a-4451-825c-5cf5cc8bad86,species,Animalia,t0106832,Planiliza klunzinger,accepted,FALSE
 af39009b-23f2-4f61-b6de-b9dcfeef7a44,species,Animalia,t0106924,Planiliza lauvergnii,accepted,TRUE
 6f13d611-12e3-4a18-a84b-802713fdcbb4,species,Animalia,t0039339,Sonotetranychus daleae,accepted,TRUE
@@ -61707,7 +61691,7 @@ abef3656-5e66-4da5-98f9-a23456e1a3da,species,Animalia,t0028605,Zeurrora indica,a
 88e8efc6-260e-49f1-8af1-87128728d599,species,Animalia,t0028598,Zelindopsis pulchra,accepted,TRUE
 f75d142e-449d-437b-bffc-c540420b0d27,species,Animalia,t0049187,Zoma taiwanica,accepted,TRUE
 6ab53315-1f4e-4e5f-ab8d-7b09f182c6a3,species,Animalia,t0028584,Yunohamella lyrica,accepted,FALSE
-44acf615-4763-4ddd-911e-def627014804,family,Animalia,t0003970,Paronellidae,accepted,FALSE
+44acf615-4763-4ddd-911e-def627014804,family,Animalia,t0003970,Paronellidae,accepted,TRUE
 0584a2d6-07c9-49ad-9354-945d19defcc9,family,Animalia,t0091631,Dicyrtomidae,accepted,TRUE
 f28106b8-e323-43da-958c-503f6b23b916,family,Animalia,t0003986,Tegulidae,accepted,TRUE
 27b1d015-aade-4f49-8f19-1e3284c38644,genus,Animalia,t0094015,Calvatomina,accepted,TRUE
@@ -62130,7 +62114,6 @@ d42b79de-8cc3-4c58-af5d-65cc37794e4e,species,Animalia,t0029177,Rhinocosmetus xip
 860301c1-91be-4f36-a4a8-69d45d93a712,species,Animalia,t0028573,Lasaeola mutilata,accepted,TRUE
 f8d0200f-84f5-4259-af12-d1b3bb8b4e17,species,Animalia,t0027661,Erranticosa coelestis,accepted,TRUE
 2a4ff497-e8ed-4ebc-9e10-97767cd492a6,species,Animalia,t0031024,Shikibutyna felis,accepted,TRUE
-66eca753-5f9a-48c7-b908-199722e9998d,species,Animalia,t0078788,Femorbiona Kayashimai,accepted,TRUE
 8491828c-9e4a-476d-8c38-98ae707baa96,species,Animalia,t0068321,Vacrothele taiwanensis,accepted,TRUE
 532bcc07-5f4c-4472-92c3-5fc4353e9563,species,Animalia,t0080849,Chimena taiwanica,accepted,TRUE
 3361925a-e3ac-405f-a5f7-4d40ded7244e,species,Animalia,t0079949,Phymodius granulosus,accepted,TRUE
@@ -63415,14 +63398,14 @@ c6e4a268-02d8-40ba-a80a-1a67a861a7bf,family,Animalia,t0102898,Botiidae,accepted,
 a0cf508b-3911-4a02-abc7-ebea3b750268,family,Animalia,t0102899,Gastromyzontidae,accepted,FALSE
 9e547033-56b6-460f-9ae7-1cb534657c09,family,Animalia,t0102900,Nemacheilidae,accepted,FALSE
 2c253a96-9fee-4938-9fa1-77e88c18ac93,family,Animalia,t0102901,Vaillantellidae,accepted,FALSE
-270860df-64a4-497a-9166-2748c70e41cb,family,Animalia,t0102903,Acheilognathidae,accepted,FALSE
+270860df-64a4-497a-9166-2748c70e41cb,family,Animalia,t0102903,Acheilognathidae,accepted,TRUE
 7a0c6db8-0e6a-4762-aec3-d3d59ca67f50,family,Animalia,t0102904,Danionidae,accepted,FALSE
-7fcd3ca2-da0f-412c-b845-917f3fffde0e,family,Animalia,t0102905,Gobionidae,accepted,FALSE
+7fcd3ca2-da0f-412c-b845-917f3fffde0e,family,Animalia,t0102905,Gobionidae,accepted,TRUE
 9b2dd747-df25-4be3-b437-23c72857838d,family,Animalia,t0102906,Leuciscidae,accepted,FALSE
 8d902fc5-1c49-4bb5-9464-509427e0e9e6,family,Animalia,t0102907,Paedocyprididae,accepted,FALSE
 0252b287-a61b-410b-82c6-2093161192de,family,Animalia,t0102908,Sundadanionidae,accepted,FALSE
 2f6a11a5-1cbd-47af-9f0f-78dfeb1c6dee,family,Animalia,t0102909,Tanichthyidae,accepted,FALSE
-217e51f5-1108-4619-84ed-1ff271e53814,family,Animalia,t0102910,Xenocyprididae,accepted,FALSE
+217e51f5-1108-4619-84ed-1ff271e53814,family,Animalia,t0102910,Xenocyprididae,accepted,TRUE
 fbf05814-65bb-4618-85cb-6df79525a34c,family,Animalia,t0102913,Citharinidae,accepted,FALSE
 668bede9-66bf-4a00-a497-3f7cbed8e15c,family,Animalia,t0102914,Distichodontidae,accepted,FALSE
 dc8bc74e-dd3f-4c5a-a0e2-75e91a64dd71,family,Animalia,t0102916,Acestrorhynchidae,accepted,FALSE
@@ -63460,7 +63443,7 @@ b64da63c-10ec-49cb-bcde-f794efa87449,family,Animalia,t0102958,Mochokidae,accepte
 2a4db8af-c3af-43d5-9a2e-3fbf31cd397d,family,Animalia,t0102959,Pangasiidae,accepted,FALSE
 3250c499-ebce-4692-840e-b951d5c1567d,family,Animalia,t0102960,Pseudopimelodidae,accepted,FALSE
 52d87b6f-2efd-4dfe-827a-f44d8f9f1489,family,Animalia,t0102961,Sisoridae,accepted,FALSE
-ac30ab3e-5caa-4f6e-a34d-8c9c476b2662,family,Animalia,t0102971,Plecoglossidae,accepted,FALSE
+ac30ab3e-5caa-4f6e-a34d-8c9c476b2662,family,Animalia,t0102971,Plecoglossidae,accepted,TRUE
 bba8eded-7837-416a-8e57-1ec0c22b7711,family,Animalia,t0102972,Salangidae,accepted,FALSE
 d902a470-f9e3-46c0-aa13-041132e6a953,family,Animalia,t0102974,Retropinnidae,accepted,FALSE
 ad3bf7f4-458e-403e-a347-5f8726ee173c,family,Animalia,t0123039,Alosidae,accepted,FALSE
@@ -66611,7 +66594,7 @@ e0aef356-09d4-4298-8693-de124f91b2f6,species,Animalia,t0097582,Cephalopyge trema
 0426d35f-6bfc-4c21-bcde-cf30fb3f1dd2,species,Animalia,t0097602,Ceromya dorsigera,accepted,TRUE
 55860ea5-cbef-4220-8532-14f1054d631d,species,Animalia,t0097603,Ceromya pendleburyi,accepted,TRUE
 79a85f6e-f285-4068-8f86-813fb4106a32,species,Animalia,t0097604,Ceromya silacea,accepted,TRUE
-f511c613-a775-467c-9b7f-4af40fa6b4ec,species,Animalia,t0097609,Cettia fortipes,accepted,FALSE
+f511c613-a775-467c-9b7f-4af40fa6b4ec,species,Animalia,t0097609,Cettia fortipes,accepted,TRUE
 08fc0259-0245-4f3d-a350-6c009375892b,species,Animalia,t0097612,Chaetexorista eutachinoides,accepted,TRUE
 6c00742c-ccb9-45eb-bb1a-f35b099ef87c,species,Animalia,t0097613,Chaetexorista javana,accepted,TRUE
 fc45443d-d09e-4da9-b65a-365845891aa2,species,Animalia,t0097614,Chaetexorista klapperichi,accepted,TRUE
